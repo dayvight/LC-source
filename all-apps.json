@@ -96,13 +96,13 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "0.9.30",
-          "buildVersion": "115",
-          "date": "2026-11-26T11:23:07+00:00",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.30/WQFiles.ipa",
-          "size": 2268148,
+          "version": "0.9.31",
+          "buildVersion": "116",
+          "date": "2026-11-28T15:25:42+00:00",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.31/WQFiles.ipa",
+          "size": 2291693,
           "minOSVersion": "26.0",
-          "localizedDescription": "Requires: iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. Not supported: iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see Tested devices.\nNeeds: a sideloading tool that keeps the App Group entitlement; see Signing in the README.\n\nWorse Query Files 0.9.30\n\nShortcuts actions, and a round of fixes after a full review of the code: safer restores and imports, fewer hangs, and faster lists.\n\nNew\n\n• Shortcuts actions: WQ Files now adds actions to the Shortcuts app, for shortcuts and automations.\n• Files: List Folder, Get File, Save File, Copy, Move, Rename, New Folder and Delete. They take full paths and work in any app's container, like the file browser.\n• Apps: Clean App Caches and Back Up App Data, by bundle identifier. Clean App Caches also takes the identifier of an app extension, as the Cache Cleaner lists them.\n• List Folder and Get File always work. Everything that changes files needs Settings → Allow Shortcuts to Change Files, which is off until you turn it on. Deleting and cleaning also need Allow Deleting. …"
+          "localizedDescription": "Requires: iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. Not supported: iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see Tested devices.\nNeeds: a sideloading tool that keeps the App Group entitlement; see Signing in the README.\n\nWorse Query Files 0.9.31\n\nChange permissions in Get Info, Import as Backup works on iOS 27.2.1, and a clearer \"Backup was edited\" warning.\n\nNew\n\n• Change permissions: in the file browser, long-press an item → Get Info → tap Permissions. Turn Read, Write and Execute on or off for Owner, Group and Everyone, or tap the top row and type a value like 644 or 755.\n• Taking read or write away from the owner (or execute, for a folder) asks first: the app the item belongs to, and WQ Files itself, may no longer be able to use it.\n• Only the owner of an item can change its permissions, so most system files can't be changed; WQ Files says so.\n• Links, app containers, the folders above them, and WQ Files' backups are never changed. Where the file browser is read-only, the Permissions row is too. …"
         }
       ],
       "appPermissions": {
