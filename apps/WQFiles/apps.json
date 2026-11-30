@@ -18,13 +18,13 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "0.9.31",
-          "buildVersion": "116",
-          "date": "2026-11-28T15:25:42+00:00",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.31/WQFiles.ipa",
-          "size": 2291693,
+          "version": "0.9.32",
+          "buildVersion": "117",
+          "date": "2026-11-30T11:23:15+00:00",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.32/WQFiles.ipa",
+          "size": 2368670,
           "minOSVersion": "26.0",
-          "localizedDescription": "Requires: iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. Not supported: iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see Tested devices.\nNeeds: a sideloading tool that keeps the App Group entitlement; see Signing in the README.\n\nWorse Query Files 0.9.31\n\nChange permissions in Get Info, Import as Backup works on iOS 27.2.1, and a clearer \"Backup was edited\" warning.\n\nNew\n\n• Change permissions: in the file browser, long-press an item → Get Info → tap Permissions. Turn Read, Write and Execute on or off for Owner, Group and Everyone, or tap the top row and type a value like 644 or 755.\n• Taking read or write away from the owner (or execute, for a folder) asks first: the app the item belongs to, and WQ Files itself, may no longer be able to use it.\n• Only the owner of an item can change its permissions, so most system files can't be changed; WQ Files says so.\n• Links, app containers, the folders above them, and WQ Files' backups are never changed. Where the file browser is read-only, the Permissions row is too. …"
+          "localizedDescription": "Requires: iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. Not supported: iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see Tested devices.\nNeeds: a sideloading tool that keeps the App Group entitlement; see Signing in the README.\n\nWorse Query Files 0.9.32\n\nBack up an app's App Groups, release notes in the app, file actions that work while searching, and restore errors that name the file.\n\nNew\n\n• Back up App Groups: many apps keep most of their data in an App Group rather than in their own folder (WhatsApp keeps its chats and media there, see #78). In Apps, tap an app → App Groups… (n) to see the groups it probably uses, with their sizes.\n• Each group has Back Up Data, Restore Backup, Share Latest Backup (AirDrop…), Open Data Folder and Copy Identifier. Back Up All backs up every group of the app at once.\n• Group backups appear in App Backups under the group's identifier, with the same checks as app backups: a content hash, the file list, the \"Backup was edited\" warning, and a backup of the current data before every restore. …"
         }
       ],
       "appPermissions": {
