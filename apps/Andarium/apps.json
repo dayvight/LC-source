@@ -18,13 +18,13 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "1.1",
-          "buildVersion": "16",
-          "date": "2026-11-22T18:45:39+00:00",
-          "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.1/Andarium-1.1-16.ipa",
-          "size": 1248669708,
+          "version": "1.2",
+          "buildVersion": "19",
+          "date": "2026-12-01T15:01:20+00:00",
+          "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.2/Andarium-1.2-19.ipa",
+          "size": 1269242800,
           "minOSVersion": "27.0",
-          "localizedDescription": "What's new\n• Root access: apps you allow in Magisk can now run as root. Turn on Root access on Home, and the next start installs the official Magisk app.\n• AOT: Android's system libraries now run from code translated ahead of time, so Android runs faster. It is on by default, in Performance on Home.\n• 120 Hz: on a ProMotion iPhone or iPad, Android can now run at 120 Hz for smoother motion, using more battery. It is off until you turn it on in Performance on Home.\n• Add to Home Screen: on iPhone and iPad with iOS 27, put an Android app's icon on the Home Screen, and open the app from there, from Shortcuts or with Siri.\n• VoiceOver and TalkBack: Andarium now works with VoiceOver. To hear Android's screen, turn on TalkBack under Accessibility.\n• Frame rate when hot: Android now lowers the frame rate only when the device is very hot. To keep it even then, set When hot to Full frame rate under Performance.\n• Text messages: Android can now receive a text message that you write. Choose Send text message… in Settings while Android is running, and it arrives as an incoming text. …"
+          "localizedDescription": "What's new\n• Screen area: Android now fills the whole screen by default. Choose Safe area, Extend to bottom or Whole screen under Screen area on Home.\n• JIT: JIT now turns on by itself when StikDebug attaches: on iPhone and iPad, tap Turn on JIT in Performance on Home. JIT improves CPU performance by more than 100% while reducing host load by about 5%. 32-bit apps run much slower with JIT, so leave JIT off if you use them. JIT is optional and experimental.\n• Keep media playing: music and podcasts now keep playing after you leave Andarium, with controls on the Lock Screen and in the Dynamic Island. It is the default choice under Background on Home. Other apps and games still pause.\n• Picture in Picture: on iPhone and iPad, Android can now keep running in a small window while you use other apps. Choose Picture in Picture under Background on Home.\n• Send feedback: email the developer from the Info menu on Home, or from Settings while the virtual machine runs, with screenshots and a bug report if you like.\n• Fixes and improvements:\n• Android starts and reopens apps about 10% faster than in 1.1 (without JIT)\n• The side keys now fade when idle, and Settings sets how much …"
         }
       ],
       "appPermissions": {
