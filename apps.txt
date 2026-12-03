@@ -9,3 +9,4 @@ WQFiles kolbicz/WQFiles
 Andarium imxieyi/Kernarium
 GlobalRefresh Yoroin/GlobalRefresh-PiP
 MoviePilotLite singleton-altman/MoviePilotLite
+MiniWatts ResistanceTo/MiniWatts
