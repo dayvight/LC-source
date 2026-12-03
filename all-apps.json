@@ -213,6 +213,58 @@
         "entitlements": [],
         "privacy": {}
       }
+    },
+    {
+      "name": "Playport",
+      "bundleIdentifier": "dev.playport.app",
+      "developerName": "playportdev",
+      "subtitle": "在 iPhone 上原生运行 Windows 游戏",
+      "localizedDescription": "在未越狱的 iPhone 上直接运行 Windows 游戏，64 位与 32 位均支持。\n游戏从你的库安装到本机，接上手柄即可开玩：运行在本机 CPU 与 GPU 上，不需要电脑、云串流或投屏。",
+      "iconURL": "https://raw.githubusercontent.com/dayvight/LC-source/refs/heads/main/apps/Playport/icon.png",
+      "tintColor": "#7C3AED",
+      "category": "games",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.5.0",
+          "buildVersion": "1",
+          "date": "2026-11-02T10:13:17+00:00",
+          "downloadURL": "https://github.com/playportdev/playport/releases/download/v0.5.0/Playport-0.5.0.ipa",
+          "size": 413322913,
+          "minOSVersion": "26.0",
+          "localizedDescription": "Playport 0.5.0: World of Warcraft, Red Dead Redemption 2, The Witcher 3: Wild Hunt – Remastered and touch controls\n\nThis is the big one. World of Warcraft is on your iPhone. Install it straight from\nBlizzard through Playport's new Battle.net store, sign in and step into Azeroth. Red\nDead Redemption 2 rides out of Arthur's cabin, The Witcher 3: Wild Hunt – Remastered\nplays in Kaer Morhen, and no controller is needed any more: on-screen touch controls\nwith three layouts, a full layout editor, a touch keyboard, controller mapping and gyro\naim. Add a redesigned Library, a performance overlay and Vulkan for every game.\n\n❤️ Playport is free, and it stays free. If it put a PC game in your pocket, please\nconsider supporting it on Ko-fi. Getting World of\nWarcraft, Red Dead Redemption 2 and The Witcher 3 running on a phone took a lot of work,\nand every donation buys time for the next release: more games and more fixes.\n\n[](https://ko-fi.com/playportdev)\n\nA donation is a gift: it buys no licence, no extra rights and no different build, and\neveryone may keep sharing Playport under its licence.\n\nUpdated IPA (2 November 2026). The 0.5.0 IPA was replaced with a build that adds three\nfixes: …"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "iDeck",
+      "bundleIdentifier": "com.kuschqin.madeira.steamui",
+      "developerName": "kuscholar",
+      "subtitle": "把 Steam Big Picture 带到 iOS",
+      "localizedDescription": "在 iOS 上还原 Steam Big Picture 的大屏体验：手柄优先的导航界面、游戏库与启动流程，适合配对手柄后当掌机使用。\n目前仅有 alpha 测试版，上游每次发布都带未签名 IPA。",
+      "iconURL": "https://raw.githubusercontent.com/dayvight/LC-source/refs/heads/main/apps/iDeck/icon.png",
+      "tintColor": "#1B2838",
+      "category": "games",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.1.3",
+          "buildVersion": "145",
+          "date": "2026-11-06T05:45:57+00:00",
+          "downloadURL": "https://github.com/kuscholar/iDeck/releases/download/v0.1.3-alpha.6/iDeck-0.1.3-alpha.6-build145.ipa",
+          "size": 173835258,
+          "minOSVersion": "26.0",
+          "localizedDescription": "Steam64 setup, one step at a time\n\nExperimental prerelease · Build145 · Known issue: Steam can freeze after the third game exit. This update improves setup; it does not fix that stability issue.\n\nWhat’s new\n\n• Install Steam64 in the launcher: downloads the matched Steam/browser packages from Valve over HTTPS, verifies sizes/SHA-256 and installs with rollback. Cancel/retry, Verify/Repair and Return to previous environment are available.\n• Four clear actions: Install Steam → Connect LocalDevVPN → Pair this device → Enable JIT. Runtime preparation is automatic, signing/address checks remain mandatory, completed steps are checked/skipped and the view follows the next action.\n• Pair in iDeck: starts the existing on-device pairing immediately with live instructions/PIN, without hunting through JIT settings. iOS calls the pairing host Madeira. Advanced methods/import/recovery/account/auto-start settings are collapsed.\n• Data stays yours: the original environment remains intact; no auth cache, game or save is silently transferred. Use Valve’s own login and Steam Guard yourself.\n\nInstall and test …"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     }
   ]
 }

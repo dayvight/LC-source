@@ -1,0 +1,36 @@
+{
+  "name": "Playport",
+  "subtitle": "在 iPhone 上原生运行 Windows 游戏",
+  "description": "在未越狱的 iPhone 上直接运行 Windows 游戏，64 位与 32 位均支持。\n游戏从你的库安装到本机，接上手柄即可开玩：运行在本机 CPU 与 GPU 上，不需要电脑、云串流或投屏。",
+  "iconURL": "https://raw.githubusercontent.com/dayvight/LC-source/refs/heads/main/apps/Playport/icon.png",
+  "website": "https://github.com/playportdev/playport",
+  "tintColor": "#7C3AED",
+  "apps": [
+    {
+      "name": "Playport",
+      "bundleIdentifier": "dev.playport.app",
+      "developerName": "playportdev",
+      "subtitle": "在 iPhone 上原生运行 Windows 游戏",
+      "localizedDescription": "在未越狱的 iPhone 上直接运行 Windows 游戏，64 位与 32 位均支持。\n游戏从你的库安装到本机，接上手柄即可开玩：运行在本机 CPU 与 GPU 上，不需要电脑、云串流或投屏。",
+      "iconURL": "https://raw.githubusercontent.com/dayvight/LC-source/refs/heads/main/apps/Playport/icon.png",
+      "tintColor": "#7C3AED",
+      "category": "games",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.5.0",
+          "buildVersion": "1",
+          "date": "2026-11-02T10:13:17+00:00",
+          "downloadURL": "https://github.com/playportdev/playport/releases/download/v0.5.0/Playport-0.5.0.ipa",
+          "size": 413322913,
+          "minOSVersion": "26.0",
+          "localizedDescription": "Playport 0.5.0: World of Warcraft, Red Dead Redemption 2, The Witcher 3: Wild Hunt – Remastered and touch controls\n\nThis is the big one. World of Warcraft is on your iPhone. Install it straight from\nBlizzard through Playport's new Battle.net store, sign in and step into Azeroth. Red\nDead Redemption 2 rides out of Arthur's cabin, The Witcher 3: Wild Hunt – Remastered\nplays in Kaer Morhen, and no controller is needed any more: on-screen touch controls\nwith three layouts, a full layout editor, a touch keyboard, controller mapping and gyro\naim. Add a redesigned Library, a performance overlay and Vulkan for every game.\n\n❤️ Playport is free, and it stays free. If it put a PC game in your pocket, please\nconsider supporting it on Ko-fi. Getting World of\nWarcraft, Red Dead Redemption 2 and The Witcher 3 running on a phone took a lot of work,\nand every donation buys time for the next release: more games and more fixes.\n\n[](https://ko-fi.com/playportdev)\n\nA donation is a gift: it buys no licence, no extra rights and no different build, and\neveryone may keep sharing Playport under its licence.\n\nUpdated IPA (2 November 2026). The 0.5.0 IPA was replaced with a build that adds three\nfixes: …"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ]
+}

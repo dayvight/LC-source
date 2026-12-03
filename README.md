@@ -24,6 +24,8 @@ https://raw.githubusercontent.com/dayvight/LC-source/refs/heads/main/all-apps.js
 | [GlobalRefresh](https://github.com/Yoroin/GlobalRefresh-PiP) | `com.yoroin.globalrefresh` | 15.0 | 全局高刷悬浮窗，基于画中画辅助解锁 ProMotion 120Hz |
 | [MoviePilotLite](https://github.com/singleton-altman/MoviePilotLite) | `com.altman.moviepilot` | 15.0 | MoviePilot 的 Flutter 移动客户端 |
 | [MiniWatts](https://github.com/ResistanceTo/MiniWatts) | `org.zhaohe.MiniWatts` | 17.0 | 充电功率、电池与温度传感器仪表 |
+| [Playport](https://github.com/playportdev/playport) | `dev.playport.app` | 26.0 | 在 iPhone 上原生运行 Windows 游戏（约 413 MB） |
+| [iDeck](https://github.com/kuscholar/iDeck) | `com.kuschqin.madeira.steamui` | 26.0 | 把 Steam Big Picture 带到 iOS（仅 alpha 版） |
 
 每个应用也保留了独立的源，位于 `apps/<应用名>/apps.json`。
 
@@ -98,7 +100,7 @@ GITHUB_TOKEN="$(gh auth token)" SOURCE_REPO=dayvight/LC-source python3 scripts/b
 
 - 只保留最新正式版，不提供历史版本回退；需要回退能力时把 `MAX_VERSIONS` 调大（如 `MAX_VERSIONS=5`）
 - 按版本号排序取最高版本，而不是按 release 创建时间
-- 跳过 prerelease 和 draft
+- 跳过 prerelease 和 draft；只有 alpha 阶段的项目可在 `meta.json` 里加 `"allow_prerelease": true` 放行（目前是 iDeck）
 - 只收录 `.ipa` 资源，自动忽略 APK / DMG / EXE 等其它平台构建
 - 版本号统一规范为纯数字（如 `v3.0.38` → `3.0.38`），因为 AltStore 要求如此
 

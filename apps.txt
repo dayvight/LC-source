@@ -10,3 +10,5 @@ Andarium imxieyi/Kernarium
 GlobalRefresh Yoroin/GlobalRefresh-PiP
 MoviePilotLite singleton-altman/MoviePilotLite
 MiniWatts ResistanceTo/MiniWatts
+Playport playportdev/playport
+iDeck kuscholar/iDeck

@@ -1,0 +1,36 @@
+{
+  "name": "iDeck",
+  "subtitle": "把 Steam Big Picture 带到 iOS",
+  "description": "在 iOS 上还原 Steam Big Picture 的大屏体验：手柄优先的导航界面、游戏库与启动流程，适合配对手柄后当掌机使用。\n目前仅有 alpha 测试版，上游每次发布都带未签名 IPA。",
+  "iconURL": "https://raw.githubusercontent.com/dayvight/LC-source/refs/heads/main/apps/iDeck/icon.png",
+  "website": "https://github.com/kuscholar/iDeck",
+  "tintColor": "#1B2838",
+  "apps": [
+    {
+      "name": "iDeck",
+      "bundleIdentifier": "com.kuschqin.madeira.steamui",
+      "developerName": "kuscholar",
+      "subtitle": "把 Steam Big Picture 带到 iOS",
+      "localizedDescription": "在 iOS 上还原 Steam Big Picture 的大屏体验：手柄优先的导航界面、游戏库与启动流程，适合配对手柄后当掌机使用。\n目前仅有 alpha 测试版，上游每次发布都带未签名 IPA。",
+      "iconURL": "https://raw.githubusercontent.com/dayvight/LC-source/refs/heads/main/apps/iDeck/icon.png",
+      "tintColor": "#1B2838",
+      "category": "games",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.1.3",
+          "buildVersion": "145",
+          "date": "2026-11-06T05:45:57+00:00",
+          "downloadURL": "https://github.com/kuscholar/iDeck/releases/download/v0.1.3-alpha.6/iDeck-0.1.3-alpha.6-build145.ipa",
+          "size": 173835258,
+          "minOSVersion": "26.0",
+          "localizedDescription": "Steam64 setup, one step at a time\n\nExperimental prerelease · Build145 · Known issue: Steam can freeze after the third game exit. This update improves setup; it does not fix that stability issue.\n\nWhat’s new\n\n• Install Steam64 in the launcher: downloads the matched Steam/browser packages from Valve over HTTPS, verifies sizes/SHA-256 and installs with rollback. Cancel/retry, Verify/Repair and Return to previous environment are available.\n• Four clear actions: Install Steam → Connect LocalDevVPN → Pair this device → Enable JIT. Runtime preparation is automatic, signing/address checks remain mandatory, completed steps are checked/skipped and the view follows the next action.\n• Pair in iDeck: starts the existing on-device pairing immediately with live instructions/PIN, without hunting through JIT settings. iOS calls the pairing host Madeira. Advanced methods/import/recovery/account/auto-start settings are collapsed.\n• Data stays yours: the original environment remains intact; no auth cache, game or save is silently transferred. Use Valve’s own login and Steam Guard yourself.\n\nInstall and test …"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ]
+}

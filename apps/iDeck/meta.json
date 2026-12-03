@@ -1,0 +1,10 @@
+{
+  "bundle": "com.kuschqin.madeira.steamui",
+  "developer": "kuscholar",
+  "subtitle": "把 Steam Big Picture 带到 iOS",
+  "description": "在 iOS 上还原 Steam Big Picture 的大屏体验：手柄优先的导航界面、游戏库与启动流程，适合配对手柄后当掌机使用。\n目前仅有 alpha 测试版，上游每次发布都带未签名 IPA。",
+  "min_os": "26.0",
+  "tint": "#1B2838",
+  "category": "games",
+  "allow_prerelease": true
+}

@@ -1,0 +1,9 @@
+{
+  "bundle": "dev.playport.app",
+  "developer": "playportdev",
+  "subtitle": "在 iPhone 上原生运行 Windows 游戏",
+  "description": "在未越狱的 iPhone 上直接运行 Windows 游戏，64 位与 32 位均支持。\n游戏从你的库安装到本机，接上手柄即可开玩：运行在本机 CPU 与 GPU 上，不需要电脑、云串流或投屏。",
+  "min_os": "26.0",
+  "tint": "#7C3AED",
+  "category": "games"
+}

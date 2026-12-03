@@ -253,9 +253,12 @@ def build_app(meta):
     print(f"==> {name} ({repo})")
     releases = api_json(f"https://api.github.com/repos/{repo}/releases?per_page=100")
 
+    # Projects that only ever publish alphas still need to be installable;
+    # meta.json opts in with "allow_prerelease": true.
+    allow_pre = bool(extra.get("allow_prerelease", False))
     seen, versions = set(), []
     for rel in releases:
-        if rel.get("draft") or rel.get("prerelease"):
+        if rel.get("draft") or (rel.get("prerelease") and not allow_pre):
             continue
         asset = pick_asset(rel.get("assets", []), name)
         if not asset:
