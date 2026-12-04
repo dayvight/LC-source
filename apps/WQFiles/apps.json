@@ -18,13 +18,13 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "0.9.32",
-          "buildVersion": "117",
-          "date": "2026-11-30T11:23:15+00:00",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.32/WQFiles.ipa",
-          "size": 2368670,
+          "version": "0.9.40",
+          "buildVersion": "122",
+          "date": "2026-12-04T19:39:34+00:00",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.40/WQFiles.ipa",
+          "size": 2411848,
           "minOSVersion": "26.0",
-          "localizedDescription": "Requires: iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. Not supported: iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see Tested devices.\nNeeds: a sideloading tool that keeps the App Group entitlement; see Signing in the README.\n\nWorse Query Files 0.9.32\n\nBack up an app's App Groups, release notes in the app, file actions that work while searching, and restore errors that name the file.\n\nNew\n\n• Back up App Groups: many apps keep most of their data in an App Group rather than in their own folder (WhatsApp keeps its chats and media there, see #78). In Apps, tap an app → App Groups… (n) to see the groups it probably uses, with their sizes.\n• Each group has Back Up Data, Restore Backup, Share Latest Backup (AirDrop…), Open Data Folder and Copy Identifier. Back Up All backs up every group of the app at once.\n• Group backups appear in App Backups under the group's identifier, with the same checks as app backups: a content hash, the file list, the \"Backup was edited\" warning, and a backup of the current data before every restore. …"
+          "localizedDescription": "Requires: iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. Not supported: iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see Tested devices.\nNeeds: a sideloading tool that keeps the App Group entitlement; see Signing in the README.\n\nWorse Query Files 0.9.40\n\nSee what a restore would change before you run it, restores that no longer give up when the app keeps writing, backups of App Groups that move between devices, three more Shortcuts actions, and a crash report in the Log.\n\nNew\n\n• Compare a backup with the current data: the Restore …? question has a new button, Compare with Current Data…. It lists what changed, was deleted or is new since the backup, so you see what the restore replaces, brings back and removes. It works for apps and App Groups.\n• Nothing is changed by comparing. Restore… on that screen leads back to the restore question.\n• The screen shows the first 300 items of each list; the Log gets all of them.\n• A backup made before 0.9.31 has no file list, so comparing it takes longer: its files are read first. …"
         }
       ],
       "appPermissions": {
