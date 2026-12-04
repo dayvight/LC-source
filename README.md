@@ -26,6 +26,7 @@ https://raw.githubusercontent.com/dayvight/LC-source/refs/heads/main/all-apps.js
 | [MiniWatts](https://github.com/ResistanceTo/MiniWatts) | `org.zhaohe.MiniWatts` | 17.0 | 充电功率、电池与温度传感器仪表 |
 | [Playport](https://github.com/playportdev/playport) | `dev.playport.app` | 26.0 | 在 iPhone 上原生运行 Windows 游戏（约 413 MB） |
 | [iDeck](https://github.com/kuscholar/iDeck) | `com.kuschqin.madeira.steamui` | 26.0 | 把 Steam Big Picture 带到 iOS（仅 alpha 版） |
+| [StikDebug](https://github.com/StikDebug/StikDebug) | `com.stik.stikdebug` | 17.4 | 设备本机运行的调试器与 JIT 启用工具 |
 
 每个应用也保留了独立的源，位于 `apps/<应用名>/apps.json`。
 

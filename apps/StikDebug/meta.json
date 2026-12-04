@@ -1,0 +1,9 @@
+{
+  "bundle": "com.stik.stikdebug",
+  "developer": "StikDebug",
+  "subtitle": "iOS 上原生运行的调试器与 JIT 启用工具",
+  "description": "在设备本机运行的调试器，可连接 iOS 17.4 及以上系统上的其他应用进行调试。\n基于 idevice 实现，无需电脑即可在 iPhone / iPad 上完成调试连接与 JIT 启用。",
+  "min_os": "17.4",
+  "tint": "#0A84FF",
+  "category": "developer"
+}

@@ -176,11 +176,11 @@
         {
           "version": "1.3.3",
           "buildVersion": "42",
-          "date": "2026-11-27T07:03:46+00:00",
-          "downloadURL": "https://github.com/singleton-altman/MoviePilotLite/releases/download/release-v1.3.3-2026-11-27/ios-v1.3.3-2026-11-27.ipa",
-          "size": 37758539,
+          "date": "2026-12-04T13:12:49+00:00",
+          "downloadURL": "https://github.com/singleton-altman/MoviePilotLite/releases/download/release-v1.3.3-2026-12-04/ios-v1.3.3-2026-12-04.ipa",
+          "size": 37758545,
           "minOSVersion": "15.0",
-          "localizedDescription": "MoviePilot Release\n\n• Version: 1.3.3\n• Build Date: 2026-11-27\n• Android: Signed universal APK\n• Android: Signed arm64-v8a APK\n• iOS: Unsigned IPA\n\niOS 安装说明：\n• IPA 为未签名包\n• 请使用自己的 Apple Developer 账号通过 AltStore、Sideloadly 或 Xcode 进行签名安装\n\nWhat's Changed\n• fix(push): iOS 设置 JPush Alias 报 6002 超时且提示原始异常串 by @singleton-altman in https://github.com/singleton-altman/MoviePilotLite/pull/166\n• feat: 适配 Vue 插件（PVE 守护神 / 爱快路由 / 豆瓣档案 / 夸克网盘 / 随机图床） by @xijin285 in https://github.com/singleton-altman/MoviePilotLite/pull/167\n• feat(media_detail): 豆瓣评论与详情页 UI 优化 by @singleton-altman in https://github.com/singleton-altman/MoviePilotLite/pull/169\n• feat(media_detail): 完善豆瓣评论列表 by @singleton-altman in https://github.com/singleton-altman/MoviePilotLite/pull/175\n• release: v1.3.2 by @singleton-altman in https://github.com/singleton-altman/MoviePilotLite/pull/176\n• style(download): 重设计下载资源弹窗 by @singleton-altman in https://github.com/singleton-altman/MoviePilotLite/pull/180\n• feat(widget): 订阅日历小组件支持多尺寸并修复 ColorOS 尺寸错乱 by @xijin285 in https://github.com/singleton-altman/MoviePilotLite/pull/181\n• release: v1.3.3 by @singleton-altman in https://github.com/singleton-altman/MoviePilotLite/pull/183 …"
+          "localizedDescription": "MoviePilot Release\n\n• Version: 1.3.3\n• Build Date: 2026-12-04\n• Android: Signed universal APK\n• Android: Signed arm64-v8a APK\n• iOS: Unsigned IPA\n\niOS 安装说明：\n• IPA 为未签名包\n• 请使用自己的 Apple Developer 账号通过 AltStore、Sideloadly 或 Xcode 进行签名安装\n\nWhat's Changed\n• fix(push): iOS 设置 JPush Alias 报 6002 超时且提示原始异常串 by @singleton-altman in https://github.com/singleton-altman/MoviePilotLite/pull/166\n• feat: 适配 Vue 插件（PVE 守护神 / 爱快路由 / 豆瓣档案 / 夸克网盘 / 随机图床） by @xijin285 in https://github.com/singleton-altman/MoviePilotLite/pull/167\n• feat(media_detail): 豆瓣评论与详情页 UI 优化 by @singleton-altman in https://github.com/singleton-altman/MoviePilotLite/pull/169\n• feat(media_detail): 完善豆瓣评论列表 by @singleton-altman in https://github.com/singleton-altman/MoviePilotLite/pull/175\n• release: v1.3.2 by @singleton-altman in https://github.com/singleton-altman/MoviePilotLite/pull/176\n• style(download): 重设计下载资源弹窗 by @singleton-altman in https://github.com/singleton-altman/MoviePilotLite/pull/180\n• feat(widget): 订阅日历小组件支持多尺寸并修复 ColorOS 尺寸错乱 by @xijin285 in https://github.com/singleton-altman/MoviePilotLite/pull/181\n• release: v1.3.3 by @singleton-altman in https://github.com/singleton-altman/MoviePilotLite/pull/183 …"
         }
       ],
       "appPermissions": {
@@ -259,6 +259,32 @@
           "size": 173835258,
           "minOSVersion": "26.0",
           "localizedDescription": "Steam64 setup, one step at a time\n\nExperimental prerelease · Build145 · Known issue: Steam can freeze after the third game exit. This update improves setup; it does not fix that stability issue.\n\nWhat’s new\n\n• Install Steam64 in the launcher: downloads the matched Steam/browser packages from Valve over HTTPS, verifies sizes/SHA-256 and installs with rollback. Cancel/retry, Verify/Repair and Return to previous environment are available.\n• Four clear actions: Install Steam → Connect LocalDevVPN → Pair this device → Enable JIT. Runtime preparation is automatic, signing/address checks remain mandatory, completed steps are checked/skipped and the view follows the next action.\n• Pair in iDeck: starts the existing on-device pairing immediately with live instructions/PIN, without hunting through JIT settings. iOS calls the pairing host Madeira. Advanced methods/import/recovery/account/auto-start settings are collapsed.\n• Data stays yours: the original environment remains intact; no auth cache, game or save is silently transferred. Use Valve’s own login and Steam Guard yourself.\n\nInstall and test …"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "StikDebug",
+      "bundleIdentifier": "com.stik.stikdebug",
+      "developerName": "StikDebug",
+      "subtitle": "iOS 上原生运行的调试器与 JIT 启用工具",
+      "localizedDescription": "在设备本机运行的调试器，可连接 iOS 17.4 及以上系统上的其他应用进行调试。\n基于 idevice 实现，无需电脑即可在 iPhone / iPad 上完成调试连接与 JIT 启用。",
+      "iconURL": "https://raw.githubusercontent.com/dayvight/LC-source/refs/heads/main/apps/StikDebug/icon.png",
+      "tintColor": "#0A84FF",
+      "category": "developer",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "3.2.2",
+          "buildVersion": "1",
+          "date": "2026-11-08T22:05:57+00:00",
+          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.2/StikDebug-3.2.2.ipa",
+          "size": 16924687,
+          "minOSVersion": "17.4",
+          "localizedDescription": "• Fix Utsuro, Henge, and \"MeloCafe\"\n\nFull Changelog: https://github.com/StikDebug/StikDebug/compare/3.2.1...3.2.2"
         }
       ],
       "appPermissions": {

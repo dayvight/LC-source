@@ -12,3 +12,4 @@ MoviePilotLite singleton-altman/MoviePilotLite
 MiniWatts ResistanceTo/MiniWatts
 Playport playportdev/playport
 iDeck kuscholar/iDeck
+StikDebug StikDebug/StikDebug
