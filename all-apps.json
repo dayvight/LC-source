@@ -70,13 +70,13 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "3.6.2",
-          "buildVersion": "3.6.2",
-          "date": "2026-12-07T12:56:14+00:00",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.6.2/HGhubX_3.6.2_ios.ipa",
-          "size": 6852507,
+          "version": "3.6.4",
+          "buildVersion": "3.6.4",
+          "date": "2026-12-08T04:00:33+00:00",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.6.4/HGhubX_3.6.4_ios.ipa",
+          "size": 6889641,
           "minOSVersion": "15.0",
-          "localizedDescription": "HGhubX v3.6.2\n\n本版面向标准版（Windows、macOS、Linux、Android、iOS 与 HarmonyOS），新增视频源隔离 WebView 浏览器模式取页能力，大幅消除多源切源卡顿，并集中修复 Android 局域网互联误显回环/VPN 地址、Material 3 按钮配色与级联层覆盖、完整发布说明展示以及嵌入式视频源管理入口问题（Android TV 同步发布 tv-v3.6.1）。\n\n新增与优化\n1. 视频源浏览器模式取页能力（#568）：支持插件声明 manifest.network.mode: \"browser\" 与调用 host.browserFetch，在桌面、Android、iOS 与 HarmonyOS 端通过零 IPC 隔离 WebView 静默取页并复用同源 window.fetch() 快路径，遇到人机验证页时自动弹出交互窗口由用户亲自完成验证，完成后立即隐藏并安全隔离会话。\n2. 多源切源、页签保活与按需分包提速（#563、#564、#565、#569）：切源时即时中止旧活动源排队与在途调用、按源单飞去重冷编译字节码并直接复用状态快照，消除安装数十个视频源时切源卡顿数秒至二十余秒的问题；近期页签保持热态、抽离媒体加载预取编排并恢复局域网互联与跨屏接力的懒加载分包，进一步减轻切换重排与冷启动开销。\n3. 精简桌面更新发布资产（#567）：桌面端正式发布不再单独上传冗余的 *.sig 文件，统一由 latest.json 承载更新签名，发布页更清晰。\n\n修复\n1. Android 局域网互联显示 127.0.0.1 或 VPN 虚拟 IP（#571）：此前在 Android 11+ 或手机开启 VPN 时，旧网卡枚举因标志位缺失误删 wlan0/eth0，退回路由探测后可能显示 127.0.0.1:17656 失效二维码或 172.17.1.1:17656 等 VPN TUN 地址 -> 补齐 SIOCGIFFLAGS/SIOCGIFCONF/RTM_GETADDR 多层物理网卡枚举并拦截 /30–/32 点对点 TUN 与虚拟/蜂窝接口，彻底移除非测试态 127.0.0.1 回退；未检测到局域网 IP 时隐藏失效二维码、保留连接码与端口、提示检查 Wi-Fi 或暂时关闭 VPN，并在点击「刷新」、网络恢复或回到前台时自动重探。 …"
+          "localizedDescription": "HGhubX v3.6.4\n\n本版面向标准版（Windows、macOS、Linux、Android、iOS 与 HarmonyOS），集中修复「局域网互联」在 Windows、Android 11+ 及虚拟网卡/桥接/VPN 环境下的 IP 识别问题、HarmonyOS 导出诊断日志插件未安装报错与 ShareKit 系统分享、Linux 开启播放诊断日志导致直链 MP4 时长锁死与首帧连跳问题，并支持桌面端预览包直接验签升级至正式版（Android TV 同步发布 tv-v3.6.3）。\n\n新增与优化\n1. HarmonyOS NEXT 原生系统分享面板（#582）：鸿蒙端「导出诊断日志」优先接入原生 @kit.ShareKit 弹出系统分享面板，并保留 sendData 与 DocumentViewPicker.save 另存为回退。\n2. 脱敏局域网检测诊断摘要（#584）：开启诊断日志后，打开「局域网互联」或刷新设备会向导出日志写入不含 IP、MAC 或 Wi-Fi 名称的 lan.detect 过滤计数摘要，便于快速定位复杂网络环境问题。\n3. 桌面端 test-pre 预览包支持应用内验签升级正式版（#581）：预览通道构建的 Windows、macOS、Linux 桌面安装包已内置同一公开更新公钥，后续可直接通过应用内「下载并安装」验签升级到正式版。\n\n修复\n1. Windows 局域网互联误报「未检测到局域网 IP」（#584）：此前网卡名称前缀过滤误伤英文 Local Area Connection 及硬件描述，且未启用网卡与 Hyper-V 外部虚拟交换机（vEthernet）/网络桥接会被写入排除表并连带阻断路由兜底 -> 改为物理主候选、软虚拟次级候选与硬排除三级分类，启用 GAA_FLAG_INCLUDE_GATEWAYS 识别带 IPv4 网关的网卡，物理网卡优先且在无独立物理 IPv4 时允许带网关的桥接/外部虚拟交换机兜底，同时排除 Wintun 与蜂窝网卡。\n2. Android 11–17 局域网互联无法枚举本机私网 IP（#584）：此前受新版本 SELinux 限制，底层 getifaddrs/ioctl/netlink 无法可靠读取局域网地址 -> 接入 Android 官方 ConnectivityManager 桥接，通过 NetworkCapabilities 与 LinkProperties 提取 Wi-Fi/以太网 私网 IPv4 并跳过 VPN/蜂窝，同步至 Rust 侧严格复验 RFC1918 边界。 …"
         }
       ],
       "appPermissions": {
@@ -96,13 +96,13 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "0.9.40",
-          "buildVersion": "122",
-          "date": "2026-12-04T19:39:34+00:00",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.40/WQFiles.ipa",
-          "size": 2411848,
+          "version": "0.9.50",
+          "buildVersion": "124",
+          "date": "2026-12-07T19:05:23+00:00",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.50/WQFiles.ipa",
+          "size": 3618141,
           "minOSVersion": "26.0",
-          "localizedDescription": "Requires: iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. Not supported: iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see Tested devices.\nNeeds: a sideloading tool that keeps the App Group entitlement; see Signing in the README.\n\nWorse Query Files 0.9.40\n\nSee what a restore would change before you run it, restores that no longer give up when the app keeps writing, backups of App Groups that move between devices, three more Shortcuts actions, and a crash report in the Log.\n\nNew\n\n• Compare a backup with the current data: the Restore …? question has a new button, Compare with Current Data…. It lists what changed, was deleted or is new since the backup, so you see what the restore replaces, brings back and removes. It works for apps and App Groups.\n• Nothing is changed by comparing. Restore… on that screen leads back to the restore question.\n• The screen shows the first 300 items of each list; the Log gets all of them.\n• A backup made before 0.9.31 has no file list, so comparing it takes longer: its files are read first. …"
+          "localizedDescription": "Requires: iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. Not supported: iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see Tested devices.\nNeeds: a sideloading tool that keeps the App Group entitlement; see Signing in the README.\n\nWorse Query Files 0.9.50\n\nFolder sizes are back where 0.9.40 showed \"size unavailable\", 30 new languages, a separate switch for Shortcuts that read files, and restores that go through when you chose Restore Anyway.\n\n[!IMPORTANT]\nShortcuts that read files stop working until you turn on a new switch. List Folder, Get File and List App Backups now need Allow Shortcuts to Read Files in Settings, which is off. Copy and Move need it too, together with Allow Shortcuts to Change Files. Shortcuts that only clean caches, back up or restore are not affected.\n\nNew …"
         }
       ],
       "appPermissions": {

@@ -18,13 +18,13 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "0.9.40",
-          "buildVersion": "122",
-          "date": "2026-12-04T19:39:34+00:00",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.40/WQFiles.ipa",
-          "size": 2411848,
+          "version": "0.9.50",
+          "buildVersion": "124",
+          "date": "2026-12-07T19:05:23+00:00",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.50/WQFiles.ipa",
+          "size": 3618141,
           "minOSVersion": "26.0",
-          "localizedDescription": "Requires: iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. Not supported: iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see Tested devices.\nNeeds: a sideloading tool that keeps the App Group entitlement; see Signing in the README.\n\nWorse Query Files 0.9.40\n\nSee what a restore would change before you run it, restores that no longer give up when the app keeps writing, backups of App Groups that move between devices, three more Shortcuts actions, and a crash report in the Log.\n\nNew\n\n• Compare a backup with the current data: the Restore …? question has a new button, Compare with Current Data…. It lists what changed, was deleted or is new since the backup, so you see what the restore replaces, brings back and removes. It works for apps and App Groups.\n• Nothing is changed by comparing. Restore… on that screen leads back to the restore question.\n• The screen shows the first 300 items of each list; the Log gets all of them.\n• A backup made before 0.9.31 has no file list, so comparing it takes longer: its files are read first. …"
+          "localizedDescription": "Requires: iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. Not supported: iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see Tested devices.\nNeeds: a sideloading tool that keeps the App Group entitlement; see Signing in the README.\n\nWorse Query Files 0.9.50\n\nFolder sizes are back where 0.9.40 showed \"size unavailable\", 30 new languages, a separate switch for Shortcuts that read files, and restores that go through when you chose Restore Anyway.\n\n[!IMPORTANT]\nShortcuts that read files stop working until you turn on a new switch. List Folder, Get File and List App Backups now need Allow Shortcuts to Read Files in Settings, which is off. Copy and Move need it too, together with Allow Shortcuts to Change Files. Shortcuts that only clean caches, back up or restore are not affected.\n\nNew …"
         }
       ],
       "appPermissions": {
