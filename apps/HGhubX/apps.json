@@ -18,13 +18,13 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "3.6.4",
-          "buildVersion": "3.6.4",
-          "date": "2026-12-08T04:00:33+00:00",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.6.4/HGhubX_3.6.4_ios.ipa",
-          "size": 6889641,
+          "version": "3.6.5",
+          "buildVersion": "3.6.5",
+          "date": "2026-12-08T10:25:59+00:00",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.6.5/HGhubX_3.6.5_ios.ipa",
+          "size": 7031722,
           "minOSVersion": "15.0",
-          "localizedDescription": "HGhubX v3.6.4\n\n本版面向标准版（Windows、macOS、Linux、Android、iOS 与 HarmonyOS），集中修复「局域网互联」在 Windows、Android 11+ 及虚拟网卡/桥接/VPN 环境下的 IP 识别问题、HarmonyOS 导出诊断日志插件未安装报错与 ShareKit 系统分享、Linux 开启播放诊断日志导致直链 MP4 时长锁死与首帧连跳问题，并支持桌面端预览包直接验签升级至正式版（Android TV 同步发布 tv-v3.6.3）。\n\n新增与优化\n1. HarmonyOS NEXT 原生系统分享面板（#582）：鸿蒙端「导出诊断日志」优先接入原生 @kit.ShareKit 弹出系统分享面板，并保留 sendData 与 DocumentViewPicker.save 另存为回退。\n2. 脱敏局域网检测诊断摘要（#584）：开启诊断日志后，打开「局域网互联」或刷新设备会向导出日志写入不含 IP、MAC 或 Wi-Fi 名称的 lan.detect 过滤计数摘要，便于快速定位复杂网络环境问题。\n3. 桌面端 test-pre 预览包支持应用内验签升级正式版（#581）：预览通道构建的 Windows、macOS、Linux 桌面安装包已内置同一公开更新公钥，后续可直接通过应用内「下载并安装」验签升级到正式版。\n\n修复\n1. Windows 局域网互联误报「未检测到局域网 IP」（#584）：此前网卡名称前缀过滤误伤英文 Local Area Connection 及硬件描述，且未启用网卡与 Hyper-V 外部虚拟交换机（vEthernet）/网络桥接会被写入排除表并连带阻断路由兜底 -> 改为物理主候选、软虚拟次级候选与硬排除三级分类，启用 GAA_FLAG_INCLUDE_GATEWAYS 识别带 IPv4 网关的网卡，物理网卡优先且在无独立物理 IPv4 时允许带网关的桥接/外部虚拟交换机兜底，同时排除 Wintun 与蜂窝网卡。\n2. Android 11–17 局域网互联无法枚举本机私网 IP（#584）：此前受新版本 SELinux 限制，底层 getifaddrs/ioctl/netlink 无法可靠读取局域网地址 -> 接入 Android 官方 ConnectivityManager 桥接，通过 NetworkCapabilities 与 LinkProperties 提取 Wi-Fi/以太网 私网 IPv4 并跳过 VPN/蜂窝，同步至 Rust 侧严格复验 RFC1918 边界。 …"
+          "localizedDescription": "HGhubX v3.6.5\n\n本版面向标准版（Windows、macOS、Linux、Android、iOS 与 HarmonyOS），重点修复起播二次转圈与预热脱靶、iOS v3.6.0–v3.6.4 非静音起播自中断暂停及切后台/换源卡死、非 RFC1918 局域网段识别问题，大幅优化长列表渲染与首屏样式加载，并全面扩充视频源插件加密、并发请求与媒体解包通用能力（Android TV 同步发布 tv-v3.6.4）。\n\n新增与优化\n1. 视频源插件 host.crypto 扩充与并发 host.fetchAsync（#592）：零新增依赖扩充 AES-128/192/256（CBC/ECB/CTR/GCM 及二进制 aadB64）、MD5/SHA-1/SHA-384/SHA-512 与对应 HMAC、PBKDF2/HKDF、带 8 MiB 防压缩炸弹上限的 gzip/zlib/raw deflate 及二进制安全编解码；新增单调用最多 8 路并发的 host.fetchAsync，完整复用 host.fetch 安全边界与取消机制。\n2. 媒体层封面解密、伪装分片解包与内联 HLS 通用性（#593）：封面 imageDecrypt 扩展支持 AES-128/256 CBC/ECB、xor、固定去头与魔数扫描，并支持受控 /img 防盗链 Referer/User-Agent；hlsUnwrap 新增固定去头与 MPEG-TS 0x47 同步扫描（兼容伪装图片分片）；PlayInfo 支持安全 Origin 头及纯内存作用域内联 playlist/hlsKey（跨全平台一致），同时保持旧版 Ed25519 签名载荷字节级兼容。\n3. 标准版长列表窗口虚拟化与首屏冷路径 CSS 拆分（#591）：分类、搜索、帖子与「我的」长列表超 48 项自动启用窗口虚拟化（600 项列表 DOM 节点压减 95%–97%），保留滚动恢复与触底加载；开启标准版冷路径样式按需分包，首屏阻塞 CSS 体积下降 43.5%（gzip 下降 42.1%），保持主题与 MD3 层叠顺序不变。\n4. 底层网络依赖统一至 reqwest 0.13（#590）：移除冗余 reqwest 0.12 并缩减 12 个依赖包，通过预配置 rustls(ring) + webpki-roots 保持全平台证书校验一致。\n\n修复 …"
         }
       ],
       "appPermissions": {
