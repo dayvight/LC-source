@@ -18,13 +18,13 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "3.7.0",
-          "buildVersion": "3.7.0",
-          "date": "2026-12-08T18:58:15+00:00",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.7.0/HGhubX_3.7.0_ios.ipa",
-          "size": 6956906,
+          "version": "3.7.2",
+          "buildVersion": "3.7.2",
+          "date": "2026-12-09T17:21:06+00:00",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.7.2/HGhubX_3.7.2_ios.ipa",
+          "size": 7395577,
           "minOSVersion": "15.0",
-          "localizedDescription": "HGhubX v3.7.0\n\n本版面向标准版（Windows、macOS、Linux、Android、iOS 与 HarmonyOS），新增 hghubx://import 深链导入预览卡片、统一流级媒体解密管线 PlayInfo.decrypt、HTTP 源按需人机验证与分源 Cookie 导入、跨平台深链导入与标签页/作者目录服务端排序，并完成覆盖前端合成、播放管线、本地媒体代理、QuickJS 运行时与多端原生壳的全栈降温降耗与性能优化，同时集中修复 Linux 桌面深链丢参数与 Wayland 窗口切前、Android 12 进设置闪退、Android 9/10 应用内更新签名校验、HarmonyOS 与桌面端浏览器模式验证窗及鸿蒙发布编译问题（Android TV 独立版同步发布 tv-v3.7.0）。\n\n新增与优化\n1. hghubx://import 深链导入预览卡片与单次拉取暂存（#613）：通过深链导入视频源时，桌面端居中弹窗、移动端底部抽屉先静默拉取并完成静态清单校验与 Ed25519 验签（不执行插件初始化脚本），清晰呈现源名、版本、已装/可升级状态、作者、签名指纹、能力标签、访问域名与原始链接；多源分享包支持勾选筛选与「仅选新增与更新」，确认导入直接复用内存暂存包，避免重复请求远端地址。\n2. 统一流级声明式媒体解密管线 PlayInfo.decrypt（#615）：统一支持 hls-key（单条或多条目/通配 #EXT-X-KEY 内存作用域注入与覆写）、mp4-cenc（覆盖 cenc/cens/cbc1/cbcs 四种方案、多轨道多 KID、任意位置拖动对齐与 HLS-fMP4 跨段共享）以及 bytes（strip-prefix/magic-scan/png-chunk/解压/xor/rc4/aes 多步组合，全流 xor/aes-ctr 支持原生 HTTP Range 随机访问）；无解密流走零锁快路径，不影响既有直链与流式转发性能。\n3. HTTP 源按需人机验证与分源「站点验证与 Cookie」管理（#617）：普通 network.mode: \"http\" 源发起授权同源请求并命中 Cloudflare 等验证拦截时，自动调起六端隔离验证窗完成过检，并将同源 Cookie 与真实 User-Agent 回写复用于后续原生请求（严格 TLS 指纹下自动切用浏览器快路径租约）；「设置 → 视频源」单源菜单新增「站点验证与 Cookie」入口，支持主动验证与导入/清空本源 Cookie（仅本地隔离持久化，不随分享短链或局域网互传导出）。 …"
+          "localizedDescription": "HGhubX v3.7.2\n\n本版面向标准版（Windows、macOS、Linux、Android、iOS 与 HarmonyOS），新增分类总览的运行时插件分类支持，大幅回落正式版安装包体积，并修复鸿蒙端直链 MP4 播几秒自动跳集以及标准版首页播放地址放久失效、点「重试」无效与随机深页死链问题（Android TV 独立版同步发布 tv-v3.7.2）。\n\n新增与优化\n1. 分类总览支持运行时插件分类（#628）：视频源插件现可实现可选方法 categories() 返回运行时分类列表；启用 capabilities.catalog.categories 时，标准版「分类」页会在频道区块前展示「全部分类」胶囊，点选后直接进入对应频道列表，未实现该方法的既有视频源行为完全不变。\n2. 正式版安装包体积显著回落（#631）：恢复 src-tauri/Cargo.toml 发布配置 [profile.release] 为 opt-level = \"z\"，撤回 tokio、reqwest、hyper、h2、rustls、serde 等 15 个非纯计算依赖的 opt-level = 3 覆写，仅保留 8 个纯 CPU 计算热点 crate（rquickjs-sys、dom_query、html5ever、serde_json、flate2、miniz_oxide、aes、ring）维持 opt-level = 3，消除 v3.7.0 以来全端安装包 30%–39% 的体积膨胀。\n\n修复\n1. HarmonyOS 播放直链 MP4 源几秒后无报错直接跳下一集（#630）：此前鸿蒙 ArkWeb（Chromium）通过 hg://localhost/seg 自定义协议请求直链 MP4 时会忽略 206 与 Content-Range，将媒体总长锁死为首个 512 KiB 分块并在播完几秒后正常触发 ended 切集 -> 为鸿蒙原生  启用与 iOS 相同的进程内随机端口 + 256-bit capability 令牌回环 HTTP 通道（支持直链流式透传与 CENC 边拉边解），并在鸿蒙构建期对齐 media-src CSP（不放宽其他平台）。\n2. 标准版首页播放地址放久失效、点「重试」无效及频繁抽到深页失效条目（#629）：此前常驻首页的播放直链缓存无有效期，且「重试」仅原地重载旧 URL，同时随机抽页池过大（120 页）高频落入深页下架区 -> 为标准版 Feed 播放链接增加 3 分钟有效期，切回首页/回前台或过期报错时暂存播放进度并自动刷新 api.play()，点「重试」强制清空旧缓存重取签名直链与解密绑定，并将首页默认随机页池收敛至 20 页（置顶标签 15 页）优先在前 8 页分层洗牌。\n\n安装与兼容提示 …"
         }
       ],
       "appPermissions": {
