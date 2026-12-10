@@ -27,6 +27,7 @@ https://raw.githubusercontent.com/dayvight/LC-source/refs/heads/main/all-apps.js
 | [Playport](https://github.com/playportdev/playport) | `dev.playport.app` | 26.0 | 在 iPhone 上原生运行 Windows 游戏（约 413 MB） |
 | [iDeck](https://github.com/kuscholar/iDeck) | `com.kuschqin.madeira.steamui` | 26.0 | 把 Steam Big Picture 带到 iOS（仅 alpha 版） |
 | [StikDebug](https://github.com/StikDebug/StikDebug) | `com.stik.stikdebug` | 17.4 | 设备本机运行的调试器与 JIT 启用工具 |
+| [WCLab](https://github.com/huami1314/WCLab) | `com.huami.wclab` | 16.0 | 在 iPhone 上开关微信灰度实验 |
 
 每个应用也保留了独立的源，位于 `apps/<应用名>/apps.json`。
 

@@ -291,6 +291,32 @@
         "entitlements": [],
         "privacy": {}
       }
+    },
+    {
+      "name": "WCLab",
+      "bundleIdentifier": "com.huami.wclab",
+      "developerName": "huami1314",
+      "subtitle": "在 iPhone 上开关微信灰度实验",
+      "localizedDescription": "直接在 iPhone 上开关微信的灰度实验，不注入、不重签微信，也不需要越狱——改的是微信本地的实验缓存。\n支持液态玻璃、首页搜索、双击未读、半屏相册等实验按分类开关；可导入 WCCC 加密配置，查看与编辑实验键值，写入前自动备份，并支持多开分身与多账号批量写入。\n基于 worse_query 访问微信容器，签名证书需提供至少一个可用的 App Group；巨魔用户装 .tipa 版本可直接读写。",
+      "iconURL": "https://raw.githubusercontent.com/dayvight/LC-source/refs/heads/main/apps/WCLab/icon.png",
+      "tintColor": "#07C160",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0.4",
+          "buildVersion": "12072001",
+          "date": "2026-12-07T12:02:59+00:00",
+          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v1.0.4/WCLab_1.0.4.ipa",
+          "size": 993354,
+          "minOSVersion": "16.0",
+          "localizedDescription": "• 新增：聊天彩蛋，修改已有彩蛋和新建彩蛋的关键词、有效期、掉落图片（支持动图）、数量和动画样式，可一键还原官方配置\n• 优化：换启动图时可以从相册或「文件」选图\n• 修复：iOS 26 上导出格式等选择框指向页面顶部，没有指向点的按钮"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     }
   ]
 }

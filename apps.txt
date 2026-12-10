@@ -13,3 +13,4 @@ MiniWatts ResistanceTo/MiniWatts
 Playport playportdev/playport
 iDeck kuscholar/iDeck
 StikDebug StikDebug/StikDebug
+WCLab huami1314/WCLab

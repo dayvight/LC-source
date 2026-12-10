@@ -1,0 +1,9 @@
+{
+  "bundle": "com.huami.wclab",
+  "developer": "huami1314",
+  "subtitle": "在 iPhone 上开关微信灰度实验",
+  "description": "直接在 iPhone 上开关微信的灰度实验，不注入、不重签微信，也不需要越狱——改的是微信本地的实验缓存。\n支持液态玻璃、首页搜索、双击未读、半屏相册等实验按分类开关；可导入 WCCC 加密配置，查看与编辑实验键值，写入前自动备份，并支持多开分身与多账号批量写入。\n基于 worse_query 访问微信容器，签名证书需提供至少一个可用的 App Group；巨魔用户装 .tipa 版本可直接读写。",
+  "min_os": "16.0",
+  "tint": "#07C160",
+  "category": "utilities"
+}
