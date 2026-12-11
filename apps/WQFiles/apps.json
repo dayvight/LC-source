@@ -18,13 +18,13 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "0.9.50",
-          "buildVersion": "124",
-          "date": "2026-12-07T19:05:23+00:00",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.50/WQFiles.ipa",
-          "size": 3618141,
+          "version": "0.9.51",
+          "buildVersion": "125",
+          "date": "2026-12-10T17:56:22+00:00",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.51/WQFiles.ipa",
+          "size": 3678660,
           "minOSVersion": "26.0",
-          "localizedDescription": "Requires: iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. Not supported: iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see Tested devices.\nNeeds: a sideloading tool that keeps the App Group entitlement; see Signing in the README.\n\nWorse Query Files 0.9.50\n\nFolder sizes are back where 0.9.40 showed \"size unavailable\", 30 new languages, a separate switch for Shortcuts that read files, and restores that go through when you chose Restore Anyway.\n\n[!IMPORTANT]\nShortcuts that read files stop working until you turn on a new switch. List Folder, Get File and List App Backups now need Allow Shortcuts to Read Files in Settings, which is off. Copy and Move need it too, together with Allow Shortcuts to Change Files. Shortcuts that only clean caches, back up or restore are not affected.\n\nNew …"
+          "localizedDescription": "Requires: iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. Not supported: iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see Tested devices.\nNeeds: a sideloading tool that keeps the App Group entitlement; see Signing in the README.\n\nWorse Query Files 0.9.51\n\nPick the right icon for sideloaded apps, replace files from Wi-Fi Sharing, App Store icons from your language's store, and a round of fixes for SQLite databases, Wi-Fi Sharing and unsaved edits.\n\nNew\n\n• Choose Icon: long-press an app in Apps → Choose Icon…, search the App Store and pick the app whose icon it should show. Made for sideloaded apps re-signed under another bundle ID. Reset Icon goes back. Works with App Store Icons off too; nothing is sent until you tap Search, and then only the search text. …"
         }
       ],
       "appPermissions": {
