@@ -18,13 +18,13 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "3.1.3",
-          "buildVersion": "2226",
-          "date": "2026-12-06T05:42:29+00:00",
-          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/Breeze-iOS-v3.1.3.ipa",
-          "size": 28853719,
+          "version": "3.1.4",
+          "buildVersion": "2227",
+          "date": "2026-12-14T03:13:46+00:00",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/Breeze-iOS-v3.1.4.ipa",
+          "size": 29177806,
           "minOSVersion": "15.0",
-          "localizedDescription": "📝 更新日志\n[v3.1.3]\n\n功能更新\n\n• 漫画列表筛选面板新增固定「跳转页面」功能，支持直接输入页码跳转\n• 漫画下载支持批量选章与指定目标文件夹，下载任务页支持按漫画分组展示\n• 漫画封面新增本地收藏星标，可在外观设置中通过「封面收藏标记」开关控制显示\n• 阅读器章节选择弹窗新增正序 / 倒序切换\n• 阅读设置新增「章节衔接卡片」开关，并优化卡片在不同屏幕下的视觉适配\n• 鸿蒙端新增图像超分（waifu2x）支持\n\n修复\n\n• 修复标题栏与阅读页页数弹窗的文字显示错误\n• 修复书架文件夹选择器与书架列表显示顺序不一致的问题\n• 修复关于页版本加载会等待贡献者列表网络请求的问题\n• 修复手机底部弹窗与筛选面板的底部安全区、导航遮罩及拖动关闭问题 by wCSnDb\n• 修复发现页账号头像内缩与顶部状态栏色差问题 by wCSnDb\n• 修复搜索框聚焦跳动、书架就地编辑搜索词与空文件夹下多选工具栏不可用等问题 by wCSnDb\n\n优化\n\n• 漫画详情页的章节已读状态改为实时刷新，阅读返回后即刻更新\n• 多选悬浮操作栏改为单行可横向滚动布局，避免窄屏下换行遮挡内容\n• 优化平板端侧边导航栏尺寸与触控热区\n• 优化插件调用与本地数据读写性能\n\nui调整\n\n• 默认主题色调整为「晴空」（本次升级会自动切为晴空主题并关闭动态取色，可在外观设置中随时重新修改）\n• 优化漫画详情页排版，去除多层卡片嵌套、改进桌面端宽屏双栏展示，并将收藏按钮文案统一为「收藏」与「云收藏」\n• 为简略与详情模式下的漫画卡片及文件夹卡片统一添加投影效果\n• 调整搜索结果栏、插件管理卡片、下拉框与标签指示线等界面细节 by wCSnDb\n\n📦 推荐下载\n\n💡 不知道该下载哪个文件？\n请查看 详细安装指南。"
+          "localizedDescription": "📝 更新日志\n[v3.1.4]\n\n功能更新\n\n• 新增「搜索订阅」功能：可在搜索结果页右下角菜单中点击「订阅此搜索」，并在追更页的「搜索订阅」标签页中统一管理与检测更新，支持更新通知与云同步；也可在外观设置中通过「显示搜索订阅」开关随时隐藏或开启\n• 追更、搜索订阅、下载任务与搜索书签页新增列表内搜索功能，方便快速查找条目 by wCSnDb\n• 下载任务页新增已完成记录保留、按漫画分组查看、排序与清理功能，并可在内容与网络设置中通过「保留下载历史」开关控制是否在下载完成后自动清理记录 by wCSnDb\n• 阅读设置新增「图片解码模式」，提供「智能高清」「屏幕像素」「原图分辨率」三种选择；默认的「智能高清」会在放大图片时自动切换为原图分辨率，兼顾清晰度与内存占用\n• 阅读设置新增「条漫滑动」限速选项，支持开启「限制条漫滑动速度」并调节滑动惯性强度（仅本机生效）\n• 外观设置新增「使用旧版底部导航栏」开关，开启后可恢复原有的贴底导航栏样式\n• 漫画编辑（本地与已下载漫画）支持从系统相册选取图片、删除章节以及弹窗编辑标题 by wCSnDb\n• 鸿蒙端新增后台持续下载支持（支持在实况窗显示下载进度），并适配平板设备\n• 安卓端首次开始下载时新增电池优化设置引导，减少后台下载被系统中断的概率；同时新增适配系统主题图标的桌面图标 by wCSnDb\n• iOS 端在应用行为设置中新增「iOS 后台保活（实验性）」开关，用于尽量维持后台下载不被系统挂起\n• 关于页面新增 Matrix 交流群组入口（与 Telegram 群组消息互通）\n\n修复\n\n• 修复进出漫画详情页时封面转场动画闪烁、遮挡、列表滚动后位置错位、多层连续跳转返回异常及 iOS 侧滑返回显示异常的问题 by wCSnDb\n• 修复书架多选操作栏在移动端被悬浮底部导航栏遮挡的问题\n• 修复桌面端搜索框文字位置与字距显示异常的问题\n• 修复鼠标悬停与透明色过渡动画中界面短暂发灰的问题 by wCSnDb\n\n优化\n\n• 切换条漫/翻页阅读模式及单双页时保持当前阅读进度，并优化条漫列模式定位与放大切换原图时的画面衔接\n• 优化漫画编辑流程，操作即时保存并改善选图体验\n• 为 Windows、macOS、Linux 桌面端列表与弹窗添加鼠标滚轮平滑滚动，并改善无极滚轮的滚动流畅度 by wCSnDb\n• 优化追更页在大量记录下的加载流畅度，减少打开和刷新时的界面卡顿\n\nui调整\n\n• 移动端底部导航栏升级为悬浮胶囊样式，优化跨页切换动画与墨水屏适配，并为底栏与桌面端侧栏添加图标动效及按压反馈 by wCSnDb\n\n📦 推荐下载\n\n💡 不知道该下载哪个文件？\n请查看 详细安装指南。"
         }
       ],
       "appPermissions": {
@@ -96,13 +96,13 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "0.9.71",
-          "buildVersion": "137",
-          "date": "2026-12-13T16:35:50+00:00",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.71/WQFiles.ipa",
-          "size": 3893984,
+          "version": "0.9.72",
+          "buildVersion": "138",
+          "date": "2026-12-14T12:59:46+00:00",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.72/WQFiles.ipa",
+          "size": 3983302,
           "minOSVersion": "26.0",
-          "localizedDescription": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\nhotd0g needs: no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install WQFiles-trollstore.tipa, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See Signing: hotd0g.\n\nFixes hotd0g on iOS 15, which 0.9.70 broke.\n\nFixed\n\n• iOS 15: every folder was refused (\"Other apps' folders\" failed in the startup check), sideloaded and with TrollStore alike. iOS 15 answers hotd0g's requests without two fields that later versions send, and WQ Files discarded the answer when they were missing. Tested on iPadOS 15.8.8, sideloaded and with TrollStore.\n• Access note: it no longer says hotd0g reaches Library on iOS 18 and earlier; folders there are refused (#98).\n\nEverything else is as in 0.9.70: no more worn-out Siri Shortcuts service, a TrollStore build (WQFiles-trollstore.tipa), app names on iOS 16.4 to 18, the Spectrum theme, Favorites and Exclude by long press. …"
+          "localizedDescription": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\nhotd0g needs: no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install WQFiles-trollstore.tipa, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See Signing: hotd0g.\n\nThe Cache Cleaner works on iOS 15 again, a Home button on every folder screen, Go to Path remembers your paths, Exclude takes effect on the first tap, and many dialogs that stayed in English are now translated. New installations start with Flow.\n\nNew\n\n• Home on every folder: the house button is on every folder screen and goes to the Home start screen in one tap, also from the Apps, Clean and Backups tabs. On iPhone the tab bar is hidden while browsing, so this is the quick way out. On the Home tab's first folder, where Back led to the start screen too, Home replaces Back; swiping back still works. …"
         }
       ],
       "appPermissions": {
@@ -311,6 +311,32 @@
           "size": 1138249,
           "minOSVersion": "16.0",
           "localizedDescription": "• 修复：微信容器检测顺序回到 2.0——先 LaunchServices / SpringBoardServices / LS 数据库，三条都找不到才去申请容器树逃逸兜底；27.0.1 上 0.23 秒完成，不再卡「检测中」\n• 修复：逃逸探测加了硬预算（2.5 秒）与失败后退避，任何情况下都不会把环境检测挂住"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "HentaiPark",
+      "bundleIdentifier": "com.hentaipark.hentaiPark",
+      "developerName": "twobirdsfly",
+      "subtitle": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏",
+      "localizedDescription": "跨平台的成人内容聚合客户端，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护。\n覆盖图集、视频、ASMR 音声、小说与游戏等资源类型，iOS 端提供未签名 IPA 供自签安装。",
+      "iconURL": "https://raw.githubusercontent.com/dayvight/LC-source/refs/heads/main/apps/HentaiPark/icon.png",
+      "tintColor": "#EC4899",
+      "category": "entertainment",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.15.6",
+          "buildVersion": "87",
+          "date": "2026-12-05T19:42:57+00:00",
+          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.15.6/HentaiPark-0.15.6-87-ios-arm64-unsigned.ipa",
+          "size": 18053575,
+          "minOSVersion": "15.0",
+          "localizedDescription": "中文\n\n新功能\n• Android 可以从 Pornhub 作者页按原站顺序播放全部视频，也可以从书架继续上次的队列和进度。无痕播放时，队列位置仅保留在当前会话中。\n\n修复\n• 修复查看开源许可证后界面意外变成英文的问题。跟随系统语言时，世界书术语也会随语言切换。\n• 修复应用检查更新时提示“软件版本信息无效”的问题。\n• 修复 Windows 上部分 AI 短剧无法获取播放地址，以及站点请求失败时看不到原始错误提示的问题。\n• 修复 Windows 打开站点后关闭窗口可能卡在“应用正在关闭”的问题。\n• Windows 快捷方式、任务栏、标题栏和安装程序现在显示应用图标。\n\n插件更新\n• Pornhub 0.0.14 支持逐页浏览作者的完整视频列表。\n\n注意事项\n• 如果旧版应用提示“软件版本信息无效”，请从本次 GitHub 发布页下载适合设备的安装包并覆盖安装。\n\nEnglish\n\nNew\n• On Android, play all videos from a Pornhub creator in their original order, or resume the queue and playback position from your library. In incognito mode, your queue position is kept only for the current session.\n\nFixes\n• Opening the license page no longer switches the interface to English. Worldbook terms now update when the app follows a system language change.\n• Fixed an error that reported invalid version information when checking for app updates.\n• Fixed playback links failing to load for some AI dramas on Windows and restored the original error message when a site request fails.\n• Fixed a Windows shutdown hang that could occur after opening a site.\n• Windows shortcuts, the taskbar, the title bar and the installer now show the app icon.\n\nPlugin updates …"
         }
       ],
       "appPermissions": {

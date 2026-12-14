@@ -1,0 +1,9 @@
+{
+  "bundle": "com.hentaipark.hentaiPark",
+  "developer": "twobirdsfly",
+  "subtitle": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏",
+  "description": "跨平台的成人内容聚合客户端，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护。\n覆盖图集、视频、ASMR 音声、小说与游戏等资源类型，iOS 端提供未签名 IPA 供自签安装。",
+  "min_os": "15.0",
+  "tint": "#EC4899",
+  "category": "entertainment"
+}

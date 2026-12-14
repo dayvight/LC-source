@@ -1,0 +1,36 @@
+{
+  "name": "HentaiPark",
+  "subtitle": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏",
+  "description": "跨平台的成人内容聚合客户端，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护。\n覆盖图集、视频、ASMR 音声、小说与游戏等资源类型，iOS 端提供未签名 IPA 供自签安装。",
+  "iconURL": "https://raw.githubusercontent.com/dayvight/LC-source/refs/heads/main/apps/HentaiPark/icon.png",
+  "website": "https://github.com/twobirdsfly/Hentai-Park",
+  "tintColor": "#EC4899",
+  "apps": [
+    {
+      "name": "HentaiPark",
+      "bundleIdentifier": "com.hentaipark.hentaiPark",
+      "developerName": "twobirdsfly",
+      "subtitle": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏",
+      "localizedDescription": "跨平台的成人内容聚合客户端，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护。\n覆盖图集、视频、ASMR 音声、小说与游戏等资源类型，iOS 端提供未签名 IPA 供自签安装。",
+      "iconURL": "https://raw.githubusercontent.com/dayvight/LC-source/refs/heads/main/apps/HentaiPark/icon.png",
+      "tintColor": "#EC4899",
+      "category": "entertainment",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.15.6",
+          "buildVersion": "87",
+          "date": "2026-12-05T19:42:57+00:00",
+          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.15.6/HentaiPark-0.15.6-87-ios-arm64-unsigned.ipa",
+          "size": 18053575,
+          "minOSVersion": "15.0",
+          "localizedDescription": "中文\n\n新功能\n• Android 可以从 Pornhub 作者页按原站顺序播放全部视频，也可以从书架继续上次的队列和进度。无痕播放时，队列位置仅保留在当前会话中。\n\n修复\n• 修复查看开源许可证后界面意外变成英文的问题。跟随系统语言时，世界书术语也会随语言切换。\n• 修复应用检查更新时提示“软件版本信息无效”的问题。\n• 修复 Windows 上部分 AI 短剧无法获取播放地址，以及站点请求失败时看不到原始错误提示的问题。\n• 修复 Windows 打开站点后关闭窗口可能卡在“应用正在关闭”的问题。\n• Windows 快捷方式、任务栏、标题栏和安装程序现在显示应用图标。\n\n插件更新\n• Pornhub 0.0.14 支持逐页浏览作者的完整视频列表。\n\n注意事项\n• 如果旧版应用提示“软件版本信息无效”，请从本次 GitHub 发布页下载适合设备的安装包并覆盖安装。\n\nEnglish\n\nNew\n• On Android, play all videos from a Pornhub creator in their original order, or resume the queue and playback position from your library. In incognito mode, your queue position is kept only for the current session.\n\nFixes\n• Opening the license page no longer switches the interface to English. Worldbook terms now update when the app follows a system language change.\n• Fixed an error that reported invalid version information when checking for app updates.\n• Fixed playback links failing to load for some AI dramas on Windows and restored the original error message when a site request fails.\n• Fixed a Windows shutdown hang that could occur after opening a site.\n• Windows shortcuts, the taskbar, the title bar and the installer now show the app icon.\n\nPlugin updates …"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ]
+}

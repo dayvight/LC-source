@@ -28,6 +28,7 @@ https://raw.githubusercontent.com/dayvight/LC-source/refs/heads/main/all-apps.js
 | [iDeck](https://github.com/kuscholar/iDeck) | `com.kuschqin.madeira.steamui` | 26.0 | 把 Steam Big Picture 带到 iOS（仅 alpha 版） |
 | [StikDebug](https://github.com/StikDebug/StikDebug) | `com.stik.stikdebug` | 17.4 | 设备本机运行的调试器与 JIT 启用工具 |
 | [WCLab](https://github.com/huami1314/WCLab) | `com.huami.wclab` | 16.0 | 在 iPhone 上开关微信灰度实验 |
+| [HentaiPark](https://github.com/twobirdsfly/Hentai-Park) | `com.hentaipark.hentaiPark` | 15.0 | 跨平台成人内容聚合客户端（图集、视频、音声、小说与游戏） |
 
 每个应用也保留了独立的源，位于 `apps/<应用名>/apps.json`。
 
