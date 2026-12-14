@@ -18,13 +18,13 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "0.9.63",
-          "buildVersion": "135",
-          "date": "2026-12-12T20:11:37+00:00",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.63/WQFiles.ipa",
-          "size": 3775340,
+          "version": "0.9.71",
+          "buildVersion": "137",
+          "date": "2026-12-13T16:35:50+00:00",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.71/WQFiles.ipa",
+          "size": 3893984,
           "minOSVersion": "26.0",
-          "localizedDescription": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\nhotd0g needs: no special entitlement. On iOS 18 and iOS 27 it needs a FileProvider carrier; iOS 15/16/17 reach the folders without one. See Signing: hotd0g.\n\nWorse Query Files 0.9.63\n\nClearer help when the Siri Shortcuts service behind hotd0g stops working, a selection toolbar that fits in every language, and a long list of fixes from a code review: restores, moves, cache cleaning, the editors and Wi-Fi Sharing.\n\nNew\n\n• Favorites at the top: in the new design, the Favorites heading has a menu with Show at the Top, which moves Favorites above Containers.\n• Wi-Fi Sharing lockout: wrong passwords in a row lock the browser out for longer each time, and each address can hold at most 8 connections.\n\nChanged …"
+          "localizedDescription": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\nhotd0g needs: no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install WQFiles-trollstore.tipa, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See Signing: hotd0g.\n\nFixes hotd0g on iOS 15, which 0.9.70 broke.\n\nFixed\n\n• iOS 15: every folder was refused (\"Other apps' folders\" failed in the startup check), sideloaded and with TrollStore alike. iOS 15 answers hotd0g's requests without two fields that later versions send, and WQ Files discarded the answer when they were missing. Tested on iPadOS 15.8.8, sideloaded and with TrollStore.\n• Access note: it no longer says hotd0g reaches Library on iOS 18 and earlier; folders there are refused (#98).\n\nEverything else is as in 0.9.70: no more worn-out Siri Shortcuts service, a TrollStore build (WQFiles-trollstore.tipa), app names on iOS 16.4 to 18, the Spectrum theme, Favorites and Exclude by long press. …"
         }
       ],
       "appPermissions": {
