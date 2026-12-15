@@ -122,13 +122,13 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "1.2",
-          "buildVersion": "19",
-          "date": "2026-12-01T15:01:20+00:00",
-          "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.2/Andarium-1.2-19.ipa",
-          "size": 1269242800,
+          "version": "1.3",
+          "buildVersion": "20",
+          "date": "2026-12-15T00:13:32+00:00",
+          "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.3/Andarium-1.3-20.ipa",
+          "size": 1274099672,
           "minOSVersion": "27.0",
-          "localizedDescription": "What's new\n• Screen area: Android now fills the whole screen by default. Choose Safe area, Extend to bottom or Whole screen under Screen area on Home.\n• JIT: JIT now turns on by itself when StikDebug attaches: on iPhone and iPad, tap Turn on JIT in Performance on Home. JIT improves CPU performance by more than 100% while reducing host load by about 5%. 32-bit apps run much slower with JIT, so leave JIT off if you use them. JIT is optional and experimental.\n• Keep media playing: music and podcasts now keep playing after you leave Andarium, with controls on the Lock Screen and in the Dynamic Island. It is the default choice under Background on Home. Other apps and games still pause.\n• Picture in Picture: on iPhone and iPad, Android can now keep running in a small window while you use other apps. Choose Picture in Picture under Background on Home.\n• Send feedback: email the developer from the Info menu on Home, or from Settings while the virtual machine runs, with screenshots and a bug report if you like.\n• Fixes and improvements:\n• Android starts and reopens apps about 10% faster than in 1.1 (without JIT)\n• The side keys now fade when idle, and Settings sets how much …"
+          "localizedDescription": "What's new\n• Profiles: keep several Androids on one device, each with its own apps, accounts, files and snapshots. Home's Snapshots row is now Profiles. A choice applies at the next start, so Andarium asks to be closed and reopened. Home Screen icons, Shortcuts and Search open apps only in the profile they belong to.\n• Display: Resolution, Screen area and 120 Hz now sit together under Display on Home (120 Hz moves out of Performance and shows on a ProMotion iPhone or iPad only for resolutions that support it).\n• Performance: apps open up to 20% faster than in 1.2. With JIT, apps open up to 51% faster than in 1.2, and 32-bit apps run up to 91% faster.\n• Security patch: Android's security patch level is now November 1, 2026 (1.2: October 1, 2026).\n• Clipboard: send text you copy on this device to Android's clipboard with one tap.\n• Port forwarding: reach a server running in Android from this device, or from other devices if you allow it, under Settings > Developer > Port forwarding. Up to 16 TCP or UDP forwards per profile; no Local Network permission is needed. …"
         }
       ],
       "appPermissions": {
