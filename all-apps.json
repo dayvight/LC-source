@@ -278,13 +278,13 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "3.3.0",
+          "version": "3.4.0",
           "buildVersion": "1",
-          "date": "2026-12-10T01:26:49+00:00",
-          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.3.0/StikDebug-3.3.0.ipa",
-          "size": 17353262,
+          "date": "2026-12-16T06:07:23+00:00",
+          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa",
+          "size": 17399661,
           "minOSVersion": "17.4",
-          "localizedDescription": "• Migrate off LocalDevVPN to sing-box MT. Note: sing-box removed their loopback functionality, sorry for the interruption while we find another course of action. There are still loopbacks out there but we don't want to draw attention to any and get them termed or anything\n• Location simulation and route screen overhaul.\n• LiVe AcTiViTiEs! Try a new route simulation then leave the app! (Doesn't work in LC) This was really fun to make lol.\n\nFull Changelog: https://github.com/StikDebug/StikDebug/compare/3.2.2...3.3.0"
+          "localizedDescription": "• Yet another loopback VPN migration\n• Proper Apple TV support\n• Misc fixes, including #507\n\nWhat's Changed\n• feat: add Swipterm to supported apps by @nekohasekai in https://github.com/StikDebug/StikDebug/pull/505\n\nNew Contributors\n• @nekohasekai made their first contribution in https://github.com/StikDebug/StikDebug/pull/505\n\nFull Changelog: https://github.com/StikDebug/StikDebug/compare/3.3.0...3.4.0"
         }
       ],
       "appPermissions": {
