@@ -96,13 +96,13 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "0.9.72",
-          "buildVersion": "138",
-          "date": "2026-12-14T12:59:46+00:00",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.72/WQFiles.ipa",
-          "size": 3983302,
+          "version": "0.9.73",
+          "buildVersion": "139",
+          "date": "2026-12-16T11:50:24+00:00",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.73/WQFiles.ipa",
+          "size": 4009125,
           "minOSVersion": "26.0",
-          "localizedDescription": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\nhotd0g needs: no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install WQFiles-trollstore.tipa, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See Signing: hotd0g.\n\nThe Cache Cleaner works on iOS 15 again, a Home button on every folder screen, Go to Path remembers your paths, Exclude takes effect on the first tap, and many dialogs that stayed in English are now translated. New installations start with Flow.\n\nNew\n\n• Home on every folder: the house button is on every folder screen and goes to the Home start screen in one tap, also from the Apps, Clean and Backups tabs. On iPhone the tab bar is hidden while browsing, so this is the quick way out. On the Home tab's first folder, where Back led to the start screen too, Home replaces Back; swiping back still works. …"
+          "localizedDescription": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\nhotd0g needs: no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install WQFiles-trollstore.tipa, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See Signing: hotd0g.\n\nWorse Query Files 0.9.73\n\nFolders can be shown as icons, pictures and videos get thumbnails, and search results can be selected to move or delete several at once. Files that iOS won't let you save now open read-only instead of failing at Save.\n\nNew\n\n• Icons view: in any folder, ••• › List or Icons. Icons is a grid of tiles with the same tap, long-press menu and Select as the list.\n• Thumbnails: pictures and videos show a preview in the list, the grid and search results. On by default. Pictures over 40 MB keep their icon.\n• File kinds: the list shows each file's kind, such as \"JPEG image\", between its size and date. …"
         }
       ],
       "appPermissions": {
@@ -304,13 +304,13 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "2.0.3",
-          "buildVersion": "12121654",
-          "date": "2026-12-12T08:55:43+00:00",
-          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.3/WCLab_2.0.3.ipa",
-          "size": 1138249,
+          "version": "2.0.5",
+          "buildVersion": "12161641",
+          "date": "2026-12-16T08:43:18+00:00",
+          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.5/WCLab_2.0.5.ipa",
+          "size": 1152643,
           "minOSVersion": "16.0",
-          "localizedDescription": "• 修复：微信容器检测顺序回到 2.0——先 LaunchServices / SpringBoardServices / LS 数据库，三条都找不到才去申请容器树逃逸兜底；27.0.1 上 0.23 秒完成，不再卡「检测中」\n• 修复：逃逸探测加了硬预算（2.5 秒）与失败后退避，任何情况下都不会把环境检测挂住"
+          "localizedDescription": "• 修复：显式声明非空 UILaunchScreen 与 UIApplicationSceneManifest，防止部分签名工具重签后偶发全面屏上下黑边问题"
         }
       ],
       "appPermissions": {
