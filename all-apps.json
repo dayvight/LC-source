@@ -96,13 +96,13 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "0.9.73",
-          "buildVersion": "139",
-          "date": "2026-12-16T11:50:24+00:00",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.73/WQFiles.ipa",
-          "size": 4009125,
+          "version": "0.9.74",
+          "buildVersion": "140",
+          "date": "2026-12-17T12:20:40+00:00",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.74/WQFiles.ipa",
+          "size": 4032978,
           "minOSVersion": "26.0",
-          "localizedDescription": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\nhotd0g needs: no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install WQFiles-trollstore.tipa, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See Signing: hotd0g.\n\nWorse Query Files 0.9.73\n\nFolders can be shown as icons, pictures and videos get thumbnails, and search results can be selected to move or delete several at once. Files that iOS won't let you save now open read-only instead of failing at Save.\n\nNew\n\n• Icons view: in any folder, ••• › List or Icons. Icons is a grid of tiles with the same tap, long-press menu and Select as the list.\n• Thumbnails: pictures and videos show a preview in the list, the grid and search results. On by default. Pictures over 40 MB keep their icon.\n• File kinds: the list shows each file's kind, such as \"JPEG image\", between its size and date. …"
+          "localizedDescription": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\nhotd0g needs: no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install WQFiles-trollstore.tipa, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See Signing: hotd0g.\n\nWorse Query Files 0.9.74\n\nSearch results now work like a folder, with details, sorting and the Icons view, and a folder's search field can search its subfolders. Go to Path suggests folders as you type. Several items can be copied at once, and sizes count the space a file really takes. On the iPhone Duo, WQ Files fills the whole open screen.\n\nNew\n\n• Search subfolders from the search field (#112): tap a folder's search field and choose This Folder or Subfolders. With Subfolders, type a name and tap Search to search everything below. The choice is remembered.\n• Search results like a folder (#112): in Search Inside Folders and Largest Files: …"
         }
       ],
       "appPermissions": {
