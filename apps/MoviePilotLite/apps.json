@@ -19,7 +19,7 @@
       "versions": [
         {
           "version": "1.3.3",
-          "buildVersion": "1.3.3",
+          "buildVersion": "42",
           "date": "2026-12-04T13:12:49+00:00",
           "downloadURL": "https://github.com/singleton-altman/MoviePilotLite/releases/download/release-v1.3.3-2026-12-04/ios-v1.3.3-2026-12-04.ipa",
           "size": 37758545,
