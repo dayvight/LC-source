@@ -96,13 +96,13 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "0.9.75",
-          "buildVersion": "141",
-          "date": "2026-12-18T17:00:09+00:00",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.75/WQFiles.ipa",
-          "size": 4056626,
+          "version": "0.9.80",
+          "buildVersion": "143",
+          "date": "2026-12-20T15:32:46+00:00",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.80/WQFiles.ipa",
+          "size": 4250537,
           "minOSVersion": "26.0",
-          "localizedDescription": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\nhotd0g needs: no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install WQFiles-trollstore.tipa, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See Signing: hotd0g.\n\nWorse Query Files 0.9.75\n\nApp names and icons now work on the iOS 27.3 release. You can choose how far a search goes, including No Limit, and jump from a result to its folder. Deleting works in folders where only Rename did before. TrollStore users can update straight from the update banner.\n\nNew\n\n• Search Limit (#114): the search screen's ••• menu offers 1,000 (as before), 10,000, 100,000 or No Limit. Picking a new limit runs the search again. Largest Files still lists the top 100 but looks through more files. When a search stops at the limit, its message points to this menu. …"
+          "localizedDescription": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\nhotd0g needs: no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install WQFiles-trollstore.tipa, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See Signing: hotd0g.\n\nWorse Query Files 0.9.80\n\nWindows let you keep several folders open and switch between them. Thumbnails load more reliably. SQLite databases now keep their -wal when you copy, delete, import or restore them, so rows don't go missing. Counts read correctly in every language. This version also has many smaller fixes from a full code review.\n\nNew\n\n• Windows (#121): keep several places open at once, like windows in Filza or tabs in Safari.\n• Opening: touch and hold a folder, a container on Home, a Favorite or an app's container in Apps, and choose Open in New Window. Or tap + in the switcher to copy the window you're in, with all its tabs. …"
         }
       ],
       "appPermissions": {
