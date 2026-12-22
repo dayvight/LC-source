@@ -18,13 +18,13 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "0.15.6",
-          "buildVersion": "87",
-          "date": "2026-12-05T19:42:57+00:00",
-          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.15.6/HentaiPark-0.15.6-87-ios-arm64-unsigned.ipa",
-          "size": 18053575,
+          "version": "0.18.0",
+          "buildVersion": "98",
+          "date": "2026-12-22T06:35:38+00:00",
+          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.0/HentaiPark-0.18.0-98-ios-arm64-unsigned.ipa",
+          "size": 20669375,
           "minOSVersion": "15.0",
-          "localizedDescription": "中文\n\n新功能\n• Android 可以从 Pornhub 作者页按原站顺序播放全部视频，也可以从书架继续上次的队列和进度。无痕播放时，队列位置仅保留在当前会话中。\n\n修复\n• 修复查看开源许可证后界面意外变成英文的问题。跟随系统语言时，世界书术语也会随语言切换。\n• 修复应用检查更新时提示“软件版本信息无效”的问题。\n• 修复 Windows 上部分 AI 短剧无法获取播放地址，以及站点请求失败时看不到原始错误提示的问题。\n• 修复 Windows 打开站点后关闭窗口可能卡在“应用正在关闭”的问题。\n• Windows 快捷方式、任务栏、标题栏和安装程序现在显示应用图标。\n\n插件更新\n• Pornhub 0.0.14 支持逐页浏览作者的完整视频列表。\n\n注意事项\n• 如果旧版应用提示“软件版本信息无效”，请从本次 GitHub 发布页下载适合设备的安装包并覆盖安装。\n\nEnglish\n\nNew\n• On Android, play all videos from a Pornhub creator in their original order, or resume the queue and playback position from your library. In incognito mode, your queue position is kept only for the current session.\n\nFixes\n• Opening the license page no longer switches the interface to English. Worldbook terms now update when the app follows a system language change.\n• Fixed an error that reported invalid version information when checking for app updates.\n• Fixed playback links failing to load for some AI dramas on Windows and restored the original error message when a site request fails.\n• Fixed a Windows shutdown hang that could occur after opening a site.\n• Windows shortcuts, the taskbar, the title bar and the installer now show the app icon.\n\nPlugin updates …"
+          "localizedDescription": "中文\n\n新功能\n\n• iPhone、iPad 和 macOS 可使用原生客户端浏览站点、管理书库和阅读作品。Linux 桌面预览版提供 Ubuntu 26.04 x86_64 安装包。\n• Android、Apple、Windows 和 Web 可直接阅读本地漫画文件夹，每个子文件夹对应一本书，原文件保持只读。\n• Apple、Windows、Linux 和 Web 的站点列表可跳到指定页。Web 支持批量启停站点、调整顺序和更改发现分组。\n• Windows 和 Linux 的酒馆支持从中间消息创建分支、编辑和回滚。Web 可单独保存并导出一段会话。\n• Linux 漫画阅读器可拆分宽页、调整翻页区域，并设置灰度、反色、暖色和亮度。\n\n改进\n\n• 首次打开页面时，加载指示器居中显示在内容区。刷新和翻页时保留已有内容。\n• Android 短视频在拖动时继续播放，松手切换，页面停稳后再更新观看历史。\n• Android 小说可在调整字号和行距时预览排版，漫画阅读器改进了双页显示、缩放和翻页。\n• 作品详情按组展示标签。图片反搜可先裁剪图片，再选择一个或多个服务查找出处。\n• 视频拖动时可预览进度，长按加速后松手恢复原倍速。直播弹幕会避开播放控件。\n• Android 音声可从文件目录选择曲目，按字幕跳转。Web 重新打开音声时会恢复专辑曲目和时间轴。\n• 备份可用密码加密，仍可导入旧版明文备份。Web 支持通过 Docker Hub 或 GHCR 部署稳定版。\n\n修复\n\n• 修复 Android 漫画预加载完成后翻页或退出阅读时可能闪退的问题。\n• 修复 Android 音声开始播放后进度可能不更新的问题。\n• 修复 Windows 在收到较早的阅读进度时可能无法继续写入书库的问题，并改进收藏和历史的媒体类型识别。\n• 修复 Windows 切换分区后筛选范围和选中状态不一致的问题。\n• 修复游戏按键在隐藏控制区或窗口失去焦点后可能保持按下的问题。\n\n插件更新\n\n• 禁漫天堂 0.0.23 改用原站最新列表，修正后续页面的加载顺序。\n\nEnglish\n\nNew\n\n• Native apps for iPhone, iPad and macOS let you browse sites, manage your library and read works. The Linux desktop preview is available for Ubuntu 26.04 x86_64. …"
         }
       ],
       "appPermissions": {
