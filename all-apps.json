@@ -96,13 +96,13 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "0.9.90",
-          "buildVersion": "144",
-          "date": "2026-12-22T12:24:13+00:00",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.90/WQFiles.ipa",
-          "size": 4304521,
+          "version": "0.9.91",
+          "buildVersion": "160",
+          "date": "2026-12-23T14:59:39+00:00",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.91/WQFiles.ipa",
+          "size": 4370774,
           "minOSVersion": "26.0",
-          "localizedDescription": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\nhotd0g needs: no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install WQFiles-trollstore.tipa, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See Signing: hotd0g.\n\nWorse Query Files 0.9.90\n\nA pie chart shows what takes up the space in a folder. Importing a folder can merge into the one that's already there. You can search inside text files, use a more compact list, and open WebP pictures and animated GIFs. On iOS 27.2 and later, Library/Caches and Library/Preferences open again.\n\nNew\n\n• Disk Usage (#133): a pie chart of what takes up the space, in the ••• menu of every folder and of lists like App Data.\n• Tap a slice or a row to go deeper. Small items are grouped as Other.\n• A progress bar shows which folder is being measured. Percentages appear when it's done.\n• Touch and hold a row and choose Show in Folder to delete, move or share the item. …"
+          "localizedDescription": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\nhotd0g needs: no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install WQFiles-trollstore.tipa, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See Signing: hotd0g.\n\nWorse Query Files 0.9.91\n\nZIPs and shared backups can be larger than 4 GB. Moving a folder can merge it into one with the same name. You can lock a file so nothing changes it, delete files without keeping a copy, search in plist files, and give backups and Favorites your own names.\n\nNew\n\n• Merge folders when moving (#134): when a folder with the same name is already there, Move Here now asks. Before, it refused the move.\n• Merge and Replace works as in Import Folder: new files are added, files with the same name are replaced, and everything else stays.\n• Replaced files are backed up first, together in one backup. …"
         }
       ],
       "appPermissions": {
@@ -337,6 +337,32 @@
           "size": 20988932,
           "minOSVersion": "15.0",
           "localizedDescription": "中文\n\n新功能\n\n• 安装站点时可按名称或分类筛选，只勾选想安装的站点。站点管理也支持筛选和批量操作。\n• 内置翻译在 Google 翻译限流或连接失败时会将相应文字发给微软翻译。自定义翻译服务不受影响。\n\n改进\n\n• 作品详情按组展示同系列和相关推荐，支持调整每行预览图数量。Android 可长按标题查看和复制完整原文。\n• 主页书架更适合横屏浏览。没有封面的小说会显示带书名的书封，音声改用紧凑信息卡。\n• 设置按阅读、播放、收藏与下载等用途分组，常用选项可在设置和对应功能页调整。\n• Android 短视频可从标题和按钮区域上下滑动切换，重试失败条目时保留已加载的视频。\n\n修复\n\n• 修复 Android 条漫滚动到章节末尾时可能闪退的问题。\n• 改善 Android 在不支持多配置的 WebView 上加载站点的兼容性，站点会话仍保持隔离。\n• 修复旧版 WebView 中浏览列表和站点测速可能无法正常发起请求的问题。\n\n插件更新\n\n• 每日大赛 0.0.14 支持查看详情标签、评论和回复。黑料网 0.0.14、51吃瓜网 0.0.14 改进标签去重与链接识别。\n• Hanime1 0.0.14 适配新版列表、分页、播放列表和清晰度选项。\n• 肉视频 0.0.4、肉视频短剧 0.0.4 适配新版页面，短剧会检查分集编号是否重复或缺失。\n• Pixiv 0.0.16 改善漫画筛选下推荐作品过少的问题。\n• Rule34Video 0.0.13 新增最新和热门分区。\n• myfans.jp 0.0.14 修复请求未带上已有登录状态的问题。\n\nEnglish\n\nNew\n\n• Filter sites by name or category and choose which ones to install. Site management also supports filters and bulk actions.\n• If Google Translate rate-limits a request or the connection fails, the built-in translator sends the affected text to Microsoft Translator. Custom translation services are unaffected.\n\nImprovements …"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "StashFlow",
+      "bundleIdentifier": "com.github.alchemistaloha.stashflow",
+      "developerName": "Alchemist-Aloha",
+      "subtitle": "Stash 服务器的跨平台客户端，Material 3 界面",
+      "localizedDescription": "面向 Stash 服务器的现代跨平台客户端，基于 Flutter 构建，采用 Material 3 界面。\n支持快速浏览、播放与媒体库管理，覆盖 Android、桌面端（Windows / macOS / Linux）、iOS 与 Web。\niOS 端以未签名 IPA 提供；上游主要测试平台为 Android、Linux 与 Windows，macOS 与 iOS 构建按原样提供。",
+      "iconURL": "https://raw.githubusercontent.com/dayvight/LC-source/refs/heads/main/apps/StashFlow/icon.png",
+      "tintColor": "#7C3AED",
+      "category": "entertainment",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.47.0",
+          "buildVersion": "133",
+          "date": "2026-12-17T18:46:28+00:00",
+          "downloadURL": "https://github.com/Alchemist-Aloha/StashFlow/releases/download/v1.47.0/StashFlow-1.47.0+133-ios-unsigned.ipa",
+          "size": 32380502,
+          "minOSVersion": "15.0",
+          "localizedDescription": "StashFlow v1.47.0\n\n🏷️ Scene Tagger\n\n• Compare local (−) and scraped (+) values under each field, including duration. The file path appears above the title, and Show more expands long descriptions from four lines.\n• Previews stack on phones in portrait and sit side by side in landscape or on wide screens. On Android, tap anywhere on the video to reveal the controls and seek bar.\n• Skip and a successful Apply scroll to the next visible scene and move keyboard focus with you.\n• Random unorganized keeps one random order throughout a scan. Turn off Hide unmatched scenes to see scenes already checked without restarting. Page size and sorting are disabled in this mode.\n• Scene Tagger remembers your mode, scraper, filters, page size, sort order, and whether you left Configuration open for each server profile. Search text clears when you reopen the tool.\n\n🔗 Applying Scraped Metadata\n\n• Apply keeps existing performers and tags and adds matches without duplicates. Unmatched tags are skipped.\n• You can choose to create the unmatched performers listed for a result. This is off by default and resets when you select a different match. …"
         }
       ],
       "appPermissions": {

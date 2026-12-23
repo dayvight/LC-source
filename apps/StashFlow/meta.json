@@ -1,0 +1,9 @@
+{
+  "bundle": "com.github.alchemistaloha.stashflow",
+  "developer": "Alchemist-Aloha",
+  "subtitle": "Stash 服务器的跨平台客户端，Material 3 界面",
+  "description": "面向 Stash 服务器的现代跨平台客户端，基于 Flutter 构建，采用 Material 3 界面。\n支持快速浏览、播放与媒体库管理，覆盖 Android、桌面端（Windows / macOS / Linux）、iOS 与 Web。\niOS 端以未签名 IPA 提供；上游主要测试平台为 Android、Linux 与 Windows，macOS 与 iOS 构建按原样提供。",
+  "min_os": "15.0",
+  "tint": "#7C3AED",
+  "category": "entertainment"
+}

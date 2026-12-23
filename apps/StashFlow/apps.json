@@ -1,0 +1,36 @@
+{
+  "name": "StashFlow",
+  "subtitle": "Stash 服务器的跨平台客户端，Material 3 界面",
+  "description": "面向 Stash 服务器的现代跨平台客户端，基于 Flutter 构建，采用 Material 3 界面。\n支持快速浏览、播放与媒体库管理，覆盖 Android、桌面端（Windows / macOS / Linux）、iOS 与 Web。\niOS 端以未签名 IPA 提供；上游主要测试平台为 Android、Linux 与 Windows，macOS 与 iOS 构建按原样提供。",
+  "iconURL": "https://raw.githubusercontent.com/dayvight/LC-source/refs/heads/main/apps/StashFlow/icon.png",
+  "website": "https://github.com/Alchemist-Aloha/StashFlow",
+  "tintColor": "#7C3AED",
+  "apps": [
+    {
+      "name": "StashFlow",
+      "bundleIdentifier": "com.github.alchemistaloha.stashflow",
+      "developerName": "Alchemist-Aloha",
+      "subtitle": "Stash 服务器的跨平台客户端，Material 3 界面",
+      "localizedDescription": "面向 Stash 服务器的现代跨平台客户端，基于 Flutter 构建，采用 Material 3 界面。\n支持快速浏览、播放与媒体库管理，覆盖 Android、桌面端（Windows / macOS / Linux）、iOS 与 Web。\niOS 端以未签名 IPA 提供；上游主要测试平台为 Android、Linux 与 Windows，macOS 与 iOS 构建按原样提供。",
+      "iconURL": "https://raw.githubusercontent.com/dayvight/LC-source/refs/heads/main/apps/StashFlow/icon.png",
+      "tintColor": "#7C3AED",
+      "category": "entertainment",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.47.0",
+          "buildVersion": "133",
+          "date": "2026-12-17T18:46:28+00:00",
+          "downloadURL": "https://github.com/Alchemist-Aloha/StashFlow/releases/download/v1.47.0/StashFlow-1.47.0+133-ios-unsigned.ipa",
+          "size": 32380502,
+          "minOSVersion": "15.0",
+          "localizedDescription": "StashFlow v1.47.0\n\n🏷️ Scene Tagger\n\n• Compare local (−) and scraped (+) values under each field, including duration. The file path appears above the title, and Show more expands long descriptions from four lines.\n• Previews stack on phones in portrait and sit side by side in landscape or on wide screens. On Android, tap anywhere on the video to reveal the controls and seek bar.\n• Skip and a successful Apply scroll to the next visible scene and move keyboard focus with you.\n• Random unorganized keeps one random order throughout a scan. Turn off Hide unmatched scenes to see scenes already checked without restarting. Page size and sorting are disabled in this mode.\n• Scene Tagger remembers your mode, scraper, filters, page size, sort order, and whether you left Configuration open for each server profile. Search text clears when you reopen the tool.\n\n🔗 Applying Scraped Metadata\n\n• Apply keeps existing performers and tags and adds matches without duplicates. Unmatched tags are skipped.\n• You can choose to create the unmatched performers listed for a result. This is off by default and resets when you select a different match. …"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ]
+}
