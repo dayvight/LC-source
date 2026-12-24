@@ -18,13 +18,13 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "0.9.91",
-          "buildVersion": "160",
-          "date": "2026-12-23T14:59:39+00:00",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.91/WQFiles.ipa",
-          "size": 4370774,
+          "version": "0.9.92",
+          "buildVersion": "161",
+          "date": "2026-12-24T13:22:11+00:00",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.92/WQFiles.ipa",
+          "size": 4390961,
           "minOSVersion": "26.0",
-          "localizedDescription": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\nhotd0g needs: no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install WQFiles-trollstore.tipa, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See Signing: hotd0g.\n\nWorse Query Files 0.9.91\n\nZIPs and shared backups can be larger than 4 GB. Moving a folder can merge it into one with the same name. You can lock a file so nothing changes it, delete files without keeping a copy, search in plist files, and give backups and Favorites your own names.\n\nNew\n\n• Merge folders when moving (#134): when a folder with the same name is already there, Move Here now asks. Before, it refused the move.\n• Merge and Replace works as in Import Folder: new files are added, files with the same name are replaced, and everything else stays.\n• Replaced files are backed up first, together in one backup. …"
+          "localizedDescription": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\nhotd0g needs: no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install WQFiles-trollstore.tipa, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See Signing: hotd0g.\n\nWorse Query Files 0.9.92\n\nPictures and videos open in full screen, and you can zoom into pictures. Files and whole folders can go to the Files app without a ZIP. When you move a file with a very long name, Cancel stays within reach. The Apps list no longer flickers during a scan.\n\nNew\n\n• Zoom for pictures (#140): pinch or double-tap to zoom in, and drag to move around.\n• Save to Files… (#143): hands files and folders to the Files app as they are, without a ZIP. Choose a folder on the device, in iCloud Drive or on a connected drive.\n• It's in the touch and hold menu, also in search results. To save several items at once, tap Select and then the Share button. …"
         }
       ],
       "appPermissions": {

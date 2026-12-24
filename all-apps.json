@@ -96,13 +96,13 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "0.9.91",
-          "buildVersion": "160",
-          "date": "2026-12-23T14:59:39+00:00",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.91/WQFiles.ipa",
-          "size": 4370774,
+          "version": "0.9.92",
+          "buildVersion": "161",
+          "date": "2026-12-24T13:22:11+00:00",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.92/WQFiles.ipa",
+          "size": 4390961,
           "minOSVersion": "26.0",
-          "localizedDescription": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\nhotd0g needs: no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install WQFiles-trollstore.tipa, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See Signing: hotd0g.\n\nWorse Query Files 0.9.91\n\nZIPs and shared backups can be larger than 4 GB. Moving a folder can merge it into one with the same name. You can lock a file so nothing changes it, delete files without keeping a copy, search in plist files, and give backups and Favorites your own names.\n\nNew\n\n• Merge folders when moving (#134): when a folder with the same name is already there, Move Here now asks. Before, it refused the move.\n• Merge and Replace works as in Import Folder: new files are added, files with the same name are replaced, and everything else stays.\n• Replaced files are backed up first, together in one backup. …"
+          "localizedDescription": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\nhotd0g needs: no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install WQFiles-trollstore.tipa, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See Signing: hotd0g.\n\nWorse Query Files 0.9.92\n\nPictures and videos open in full screen, and you can zoom into pictures. Files and whole folders can go to the Files app without a ZIP. When you move a file with a very long name, Cancel stays within reach. The Apps list no longer flickers during a scan.\n\nNew\n\n• Zoom for pictures (#140): pinch or double-tap to zoom in, and drag to move around.\n• Save to Files… (#143): hands files and folders to the Files app as they are, without a ZIP. Choose a folder on the device, in iCloud Drive or on a connected drive.\n• It's in the touch and hold menu, also in search results. To save several items at once, tap Select and then the Share button. …"
         }
       ],
       "appPermissions": {
@@ -363,6 +363,32 @@
           "size": 32380502,
           "minOSVersion": "15.0",
           "localizedDescription": "StashFlow v1.47.0\n\n🏷️ Scene Tagger\n\n• Compare local (−) and scraped (+) values under each field, including duration. The file path appears above the title, and Show more expands long descriptions from four lines.\n• Previews stack on phones in portrait and sit side by side in landscape or on wide screens. On Android, tap anywhere on the video to reveal the controls and seek bar.\n• Skip and a successful Apply scroll to the next visible scene and move keyboard focus with you.\n• Random unorganized keeps one random order throughout a scan. Turn off Hide unmatched scenes to see scenes already checked without restarting. Page size and sorting are disabled in this mode.\n• Scene Tagger remembers your mode, scraper, filters, page size, sort order, and whether you left Configuration open for each server profile. Search text clears when you reopen the tool.\n\n🔗 Applying Scraped Metadata\n\n• Apply keeps existing performers and tags and adds matches without duplicates. Unmatched tags are skipped.\n• You can choose to create the unmatched performers listed for a result. This is off by default and resets when you select a different match. …"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "Erosion-CN",
+      "bundleIdentifier": "com.jbdotparty.Erosion",
+      "developerName": "Kianuni",
+      "subtitle": "国行 Apple 智能、eSIM 与 MobileGestalt 系统配置工具箱",
+      "localizedDescription": "基于 worse_query 的 iOS / iPadOS 系统配置与 MobileGestalt 研究工具箱，中英双语界面，带防白苹果安全加固：原位写入、应用前预览、写后读回校验、不一致自动回滚，原厂双备份可一键恢复。\n支持国行 Apple 智能（LL / LL/A）、FaceTime 音频、境外 eSIM、Wi-Fi 命名等配置，以及 App 暂存舱、文件传输、缓存清理、跨容器文件浏览与电池诊断。\n支持 iOS 27.0–27.4 beta（27.3 beta 2+ 自动切换 Splork 兼容通道）与 iOS 26.x 部分功能；侧载签名需保留 App Group 权限。",
+      "iconURL": "https://raw.githubusercontent.com/dayvight/LC-source/refs/heads/main/apps/Erosion-CN/icon.png",
+      "tintColor": "#CF7D46",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0.19",
+          "buildVersion": "44",
+          "date": "2026-12-24T08:36:10+00:00",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.19/Erosion_v1.0.19_Bilingual.ipa",
+          "size": 7494917,
+          "minOSVersion": "26.0",
+          "localizedDescription": "Erosion-CN v1.0.19 (Build 44)\n\n更新内容 / What's New\n\n简体中文\n• 修了 /var/mobile/Library 本地载体授权的参数格式与快速目录定位，真机实测已打通 iOS / iPadOS 26.0 - 27.4 beta 的「液态玻璃与帧率浮窗」及「桌面布局快照」原位读写（#124、#128、#130）。\n• 调整 /var/mobile/Library 授权失败路径，跳过无效的 10 秒全盘扫描回退。\n\nEnglish\n• Fixed local carrier authorization format and fast directory lookup for /var/mobile/Library, enabling in-place read/write in *Glass & Metal HUD* and *Home-Screen Icon Layout Snapshots* across iOS / iPadOS 26.0 - 27.4 beta (#124, #128, #130).\n• Updated /var/mobile/Library fallback handling to skip redundant 10-second full-disk scans on failure.\n\n构建校验 / Build Verification\n• IPA: Erosion_v1.0.19_Bilingual.ipa\n• Version: 1.0.19 (Build 44)\n• Size: 7494917 bytes\n• SHA-256: 15ba3749a3cc099bffc78de8c0e224f8e963a15f904987f29e4e0d35578e89d1"
         }
       ],
       "appPermissions": {

@@ -16,3 +16,4 @@ StikDebug StikDebug/StikDebug
 WCLab huami1314/WCLab
 HentaiPark twobirdsfly/Hentai-Park
 StashFlow Alchemist-Aloha/StashFlow
+Erosion-CN Kianuni/Erosion-CN

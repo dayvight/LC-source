@@ -1,0 +1,36 @@
+{
+  "name": "Erosion-CN",
+  "subtitle": "国行 Apple 智能、eSIM 与 MobileGestalt 系统配置工具箱",
+  "description": "基于 worse_query 的 iOS / iPadOS 系统配置与 MobileGestalt 研究工具箱，中英双语界面，带防白苹果安全加固：原位写入、应用前预览、写后读回校验、不一致自动回滚，原厂双备份可一键恢复。\n支持国行 Apple 智能（LL / LL/A）、FaceTime 音频、境外 eSIM、Wi-Fi 命名等配置，以及 App 暂存舱、文件传输、缓存清理、跨容器文件浏览与电池诊断。\n支持 iOS 27.0–27.4 beta（27.3 beta 2+ 自动切换 Splork 兼容通道）与 iOS 26.x 部分功能；侧载签名需保留 App Group 权限。",
+  "iconURL": "https://raw.githubusercontent.com/dayvight/LC-source/refs/heads/main/apps/Erosion-CN/icon.png",
+  "website": "https://github.com/Kianuni/Erosion-CN",
+  "tintColor": "#CF7D46",
+  "apps": [
+    {
+      "name": "Erosion-CN",
+      "bundleIdentifier": "com.jbdotparty.Erosion",
+      "developerName": "Kianuni",
+      "subtitle": "国行 Apple 智能、eSIM 与 MobileGestalt 系统配置工具箱",
+      "localizedDescription": "基于 worse_query 的 iOS / iPadOS 系统配置与 MobileGestalt 研究工具箱，中英双语界面，带防白苹果安全加固：原位写入、应用前预览、写后读回校验、不一致自动回滚，原厂双备份可一键恢复。\n支持国行 Apple 智能（LL / LL/A）、FaceTime 音频、境外 eSIM、Wi-Fi 命名等配置，以及 App 暂存舱、文件传输、缓存清理、跨容器文件浏览与电池诊断。\n支持 iOS 27.0–27.4 beta（27.3 beta 2+ 自动切换 Splork 兼容通道）与 iOS 26.x 部分功能；侧载签名需保留 App Group 权限。",
+      "iconURL": "https://raw.githubusercontent.com/dayvight/LC-source/refs/heads/main/apps/Erosion-CN/icon.png",
+      "tintColor": "#CF7D46",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0.19",
+          "buildVersion": "44",
+          "date": "2026-12-24T08:36:10+00:00",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.19/Erosion_v1.0.19_Bilingual.ipa",
+          "size": 7494917,
+          "minOSVersion": "26.0",
+          "localizedDescription": "Erosion-CN v1.0.19 (Build 44)\n\n更新内容 / What's New\n\n简体中文\n• 修了 /var/mobile/Library 本地载体授权的参数格式与快速目录定位，真机实测已打通 iOS / iPadOS 26.0 - 27.4 beta 的「液态玻璃与帧率浮窗」及「桌面布局快照」原位读写（#124、#128、#130）。\n• 调整 /var/mobile/Library 授权失败路径，跳过无效的 10 秒全盘扫描回退。\n\nEnglish\n• Fixed local carrier authorization format and fast directory lookup for /var/mobile/Library, enabling in-place read/write in *Glass & Metal HUD* and *Home-Screen Icon Layout Snapshots* across iOS / iPadOS 26.0 - 27.4 beta (#124, #128, #130).\n• Updated /var/mobile/Library fallback handling to skip redundant 10-second full-disk scans on failure.\n\n构建校验 / Build Verification\n• IPA: Erosion_v1.0.19_Bilingual.ipa\n• Version: 1.0.19 (Build 44)\n• Size: 7494917 bytes\n• SHA-256: 15ba3749a3cc099bffc78de8c0e224f8e963a15f904987f29e4e0d35578e89d1"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ]
+}

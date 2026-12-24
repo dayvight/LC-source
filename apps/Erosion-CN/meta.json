@@ -1,0 +1,9 @@
+{
+  "bundle": "com.jbdotparty.Erosion",
+  "developer": "Kianuni",
+  "subtitle": "国行 Apple 智能、eSIM 与 MobileGestalt 系统配置工具箱",
+  "description": "基于 worse_query 的 iOS / iPadOS 系统配置与 MobileGestalt 研究工具箱，中英双语界面，带防白苹果安全加固：原位写入、应用前预览、写后读回校验、不一致自动回滚，原厂双备份可一键恢复。\n支持国行 Apple 智能（LL / LL/A）、FaceTime 音频、境外 eSIM、Wi-Fi 命名等配置，以及 App 暂存舱、文件传输、缓存清理、跨容器文件浏览与电池诊断。\n支持 iOS 27.0–27.4 beta（27.3 beta 2+ 自动切换 Splork 兼容通道）与 iOS 26.x 部分功能；侧载签名需保留 App Group 权限。",
+  "min_os": "26.0",
+  "tint": "#CF7D46",
+  "category": "utilities"
+}
