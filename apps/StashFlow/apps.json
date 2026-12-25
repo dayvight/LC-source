@@ -18,13 +18,13 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "1.47.0",
-          "buildVersion": "133",
-          "date": "2026-12-17T18:46:28+00:00",
-          "downloadURL": "https://github.com/Alchemist-Aloha/StashFlow/releases/download/v1.47.0/StashFlow-1.47.0+133-ios-unsigned.ipa",
-          "size": 32380502,
+          "version": "1.48.0",
+          "buildVersion": "151",
+          "date": "2026-12-25T08:48:26+00:00",
+          "downloadURL": "https://github.com/Alchemist-Aloha/StashFlow/releases/download/v1.48.0/StashFlow-1.48.0+151-ios-unsigned.ipa",
+          "size": 33866518,
           "minOSVersion": "15.0",
-          "localizedDescription": "StashFlow v1.47.0\n\n🏷️ Scene Tagger\n\n• Compare local (−) and scraped (+) values under each field, including duration. The file path appears above the title, and Show more expands long descriptions from four lines.\n• Previews stack on phones in portrait and sit side by side in landscape or on wide screens. On Android, tap anywhere on the video to reveal the controls and seek bar.\n• Skip and a successful Apply scroll to the next visible scene and move keyboard focus with you.\n• Random unorganized keeps one random order throughout a scan. Turn off Hide unmatched scenes to see scenes already checked without restarting. Page size and sorting are disabled in this mode.\n• Scene Tagger remembers your mode, scraper, filters, page size, sort order, and whether you left Configuration open for each server profile. Search text clears when you reopen the tool.\n\n🔗 Applying Scraped Metadata\n\n• Apply keeps existing performers and tags and adds matches without duplicates. Unmatched tags are skipped.\n• You can choose to create the unmatched performers listed for a result. This is off by default and resets when you select a different match. …"
+          "localizedDescription": "StashFlow v1.48.0\n\n💬 Generated Captions\n\n• On-device subtitles are now called Generated captions. Open Generate captions… in the player's subtitle menu to set them up.\n• Options are grouped into Transcription and Translation. Run each one On device, through an OpenAI-compatible API, or skip it, in any combination.\n• To translate subtitles a scene already has, set Transcribe with to Skip – translate existing subtitles.\n• Check server tests your API address and key and lists the server's models to pick from. When both steps use an API, translation can have its own server and key.\n• When you use an API, audio or subtitle text is sent to the server you enter. API keys are kept in secure storage and left out of configuration backups. With On device selected for both steps, audio and text stay on your device.\n• Captions pause in Picture-in-Picture, in the background, and in the mini player, then continue from the current position when you return to the player.\n\n📝 Subtitles\n\n• Subtitles from your Stash server now load when you sign in with a username and password.\n• If a subtitle can't be loaded, the one you were watching stays on, and the menu shows the right selection. …"
         }
       ],
       "appPermissions": {
