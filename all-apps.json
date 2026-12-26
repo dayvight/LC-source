@@ -253,12 +253,12 @@
       "versions": [
         {
           "version": "0.1.3",
-          "buildVersion": "145",
-          "date": "2026-11-06T05:45:57+00:00",
-          "downloadURL": "https://github.com/kuscholar/iDeck/releases/download/v0.1.3-alpha.6/iDeck-0.1.3-alpha.6-build145.ipa",
-          "size": 173835258,
+          "buildVersion": "791",
+          "date": "2026-12-26T05:26:54+00:00",
+          "downloadURL": "https://github.com/kuscholar/iDeck/releases/download/v0.1.3-alpha.7/iDeck-0.1.3-alpha.7-build791.ipa",
+          "size": 173287432,
           "minOSVersion": "26.0",
-          "localizedDescription": "Steam64 setup, one step at a time\n\nExperimental prerelease · Build145 · Known issue: Steam can freeze after the third game exit. This update improves setup; it does not fix that stability issue.\n\nWhat’s new\n\n• Install Steam64 in the launcher: downloads the matched Steam/browser packages from Valve over HTTPS, verifies sizes/SHA-256 and installs with rollback. Cancel/retry, Verify/Repair and Return to previous environment are available.\n• Four clear actions: Install Steam → Connect LocalDevVPN → Pair this device → Enable JIT. Runtime preparation is automatic, signing/address checks remain mandatory, completed steps are checked/skipped and the view follows the next action.\n• Pair in iDeck: starts the existing on-device pairing immediately with live instructions/PIN, without hunting through JIT settings. iOS calls the pairing host Madeira. Advanced methods/import/recovery/account/auto-start settings are collapsed.\n• Data stays yours: the original environment remains intact; no auth cache, game or save is silently transferred. Use Valve’s own login and Steam Guard yourself.\n\nInstall and test …"
+          "localizedDescription": "Build 791 IPA · Installation · Device validation · 中文\n\nCrab Game reached its 3D menu and returned to Steam automatically five\ntimes in one session. Steam showed Play and completed cloud sync after\neach exit. A separate launch failed before login. The test used a separate app identity. The public IPA retains the\nAlpha 6 identifiers and requires your own development signature.\n\nEnglish\n\n• Built-in JIT now looks up the local pairing service while iDeck is open.\n  If discovery fails, the error identifies the pairing or network step.\n• Steam Big Picture has more room for browser tables when opening Library.\n  The translation cache has less address space available, down from 7 GiB\n  to 5.5 GiB. Large games may reach this limit sooner.\n• The Steam64 runtime tracks game threads and reuses selected reservations\n  after a verified clean exit. Crab Game also uses\n  part of its existing stack reservation for thread support stacks to\n  reduce launch failures when free memory is fragmented.\n• The JIT pool tracks more freed blocks. This reduces failed graphics\n  starts when repeated launches fill the tracking table. With image …"
         }
       ],
       "appPermissions": {
