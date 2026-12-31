@@ -18,13 +18,13 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "1.49.0",
-          "buildVersion": "160",
-          "date": "2026-12-31T06:16:16+00:00",
-          "downloadURL": "https://github.com/Alchemist-Aloha/StashFlow/releases/download/v1.49.0/StashFlow-1.49.0+160-ios-unsigned.ipa",
-          "size": 34168308,
+          "version": "1.49.1",
+          "buildVersion": "163",
+          "date": "2026-12-31T18:12:07+00:00",
+          "downloadURL": "https://github.com/Alchemist-Aloha/StashFlow/releases/download/v1.49.1/StashFlow-1.49.1+163-ios-unsigned.ipa",
+          "size": 34168291,
           "minOSVersion": "15.0",
-          "localizedDescription": ""
+          "localizedDescription": "StashFlow v1.49.1\n\n🐧 Linux\n\n• Fixed the AppImage crashing at startup on some systems, often with a \"No provider of glGetShaderiv found\" error. It now uses your system's own graphics libraries instead of bundled copies that could clash with your driver.\n• The AppImage now also uses your system's C++ runtime, as the ZIP already does, so older distributions may need an update to run it."
         }
       ],
       "appPermissions": {
