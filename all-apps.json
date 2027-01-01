@@ -253,12 +253,12 @@
       "versions": [
         {
           "version": "0.2.0",
-          "buildVersion": "810",
+          "buildVersion": "811",
           "date": "2026-12-31T06:01:52+00:00",
-          "downloadURL": "https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/iDeck-0.2.0-build810.ipa",
-          "size": 61517171,
+          "downloadURL": "https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/iDeck-0.2.0-build811.ipa",
+          "size": 61517337,
           "minOSVersion": "26.0",
-          "localizedDescription": "Download the Build 810 IPA · Checksums · Source guide · Credits\n\nBeta 1 brings the native Steam backend to iDeck. The familiar Setup screen guides you through installing Steam, connecting LocalDevVPN, pairing the phone and enabling JIT.\n\n• The in-game controller uses iDeck’s 18-control layout, with four optional rear buttons.\n• Steam uses the active window size to reduce letterboxing on wider displays.\n• The Windows compatibility files are included. The installer downloads Steam from Valve and can resume interrupted downloads.\n\nBefore you install\n\nKeep your Alpha 8 installation and back up your saves. Logins and saves do not transfer automatically. If you have a free signing slot, use a separate app identity to keep both versions installed.\n\nThe IPA SHA-256 is 8bf532976711096fd1e30de62954c68ef866ac1cd575d276799cc17291e3f22e.\n\nInstallation\n\nUse an iPhone running iOS 27 or later. Sign the app and its Unlock extension together with a compatible signing tool. Keep the Increased Memory Limit entitlement enabled. …"
+          "localizedDescription": "Download the Build 811 IPA · Checksums · Source guide · Credits\n\nBuild 811 replaces 810 in Beta 1. New pairing requests in iOS Settings now say Pair with iDeck. The game exit alert uses Close iDeck. The Windows runtime is unchanged.\n\nUpdating from 810? Back up your saves and install over the existing Beta using the same signing account, team and final bundle ID. Keep a working pairing. There’s no need to pair again just to change the displayed name.\n\nBeta 1 brings the native Steam backend to iDeck. The familiar Setup screen guides you through installing Steam, connecting LocalDevVPN, pairing the phone and enabling JIT.\n\n• The in-game controller uses iDeck’s 18-control layout, with four optional rear buttons.\n• Steam uses the active window size to reduce letterboxing on wider displays.\n• The Windows compatibility files are included. The installer downloads Steam from Valve and can resume interrupted downloads.\n\nBefore you install\n\nInstallation · 中文安装教程\n\nKeep LocalDevVPN installed. Check local connection requirements before installing. …"
         }
       ],
       "appPermissions": {
