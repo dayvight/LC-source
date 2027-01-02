@@ -293,32 +293,6 @@
       }
     },
     {
-      "name": "WCLab",
-      "bundleIdentifier": "com.huami.wclab",
-      "developerName": "huami1314",
-      "subtitle": "在 iPhone 上开关微信灰度实验",
-      "localizedDescription": "直接在 iPhone 上开关微信的灰度实验，不注入、不重签微信，也不需要越狱——改的是微信本地的实验缓存。\n支持液态玻璃、首页搜索、双击未读、半屏相册等实验按分类开关；可导入 WCCC 加密配置，查看与编辑实验键值，写入前自动备份，并支持多开分身与多账号批量写入。\n基于 worse_query 访问微信容器，签名证书需提供至少一个可用的 App Group；巨魔用户装 .tipa 版本可直接读写。",
-      "iconURL": "https://raw.githubusercontent.com/dayvight/LC-source/refs/heads/main/apps/WCLab/icon.png",
-      "tintColor": "#07C160",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "2.0.6",
-          "buildVersion": "12311621",
-          "date": "2026-12-31T08:22:18+00:00",
-          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.6/WCLab_2.0.6.ipa",
-          "size": 1164982,
-          "minOSVersion": "16.0",
-          "localizedDescription": "• 新增：实验配置里的「恢复官方配置」——灰度改乱后，一键删除微信下发的实验缓存，让微信重新拉取；删除前自动备份，免打扰设置不受影响\n• 说明：操作前请先彻底退出微信；重新下发的时间由微信服务器决定，不一定立刻恢复"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      }
-    },
-    {
       "name": "HentaiPark",
       "bundleIdentifier": "com.hentaipark.hentaiPark",
       "developerName": "twobirdsfly",
